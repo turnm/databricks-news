@@ -2,7 +2,7 @@
 %ìåãû ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/F1 2 0 R /F2+0 130 0 R /F3+0 134 0 R /F4+0 138 0 R
+/F1 2 0 R /F2+0 133 0 R /F3+0 137 0 R /F4+0 141 0 R
 >>
 endobj
 2 0 obj
@@ -75,7 +75,7 @@ endobj
 endobj
 12 0 obj
 <<
-/Annots [ 3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R ] /Contents 142 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 141 0 R /Resources <<
+/Annots [ 3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R ] /Contents 145 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 144 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -163,63 +163,63 @@ endobj
 24 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-code-tasks-in-lakeflow-jobs-are-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 353.9208 299.6046 368.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-5)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 353.9208 382.0596 368.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 25 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-code-tasks-in-lakeflow-jobs-are-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 292.7333 125.6126 305.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-5)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 307.2333 125.6126 320.2333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 26 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/introducing-agent-memory-databricks)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 255.9208 370.3986 270.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-code-tasks-in-lakeflow-jobs-are-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 270.4208 299.6046 285.4208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 27 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/introducing-agent-memory-databricks)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 194.0583 125.6126 204.8583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-code-tasks-in-lakeflow-jobs-are-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 209.2333 125.6126 222.2333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 28 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#agent-memory-pipelines-are-in-beta)
->> /Border [ 0 0 0 ] /Rect [ 164.8256 194.0583 222.0746 204.8583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/introducing-agent-memory-databricks)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 172.4208 370.3986 187.4208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 29 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/memcurrent-designing-persistent-memory-production-agents)
->> /Border [ 0 0 0 ] /Rect [ 261.2876 194.0583 327.8696 204.8583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/introducing-agent-memory-databricks)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 110.5583 125.6126 121.3583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 30 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/customerlake-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 157.9208 488.0781 172.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#agent-memory-pipelines-are-in-beta)
+>> /Border [ 0 0 0 ] /Rect [ 164.8256 110.5583 222.0746 121.3583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 31 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/customerlake-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 96.73327 125.6126 109.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/memcurrent-designing-persistent-memory-production-agents)
+>> /Border [ 0 0 0 ] /Rect [ 261.2876 110.5583 327.8696 121.3583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 32 0 obj
 <<
 /Annots [ 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 
-  23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R ] /Contents 143 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 141 0 R /Resources <<
+  23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R ] /Contents 146 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 144 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -230,112 +230,112 @@ endobj
 33 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#file-upload-in-genie-one-and-genie-agents-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 742.9208 336.8416 757.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/customerlake-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 742.9208 488.0781 757.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 34 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#file-upload-in-genie-one-and-genie-agents-is-now-generally-available)
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/customerlake-beta)
 >> /Border [ 0 0 0 ] /Rect [ 57.02362 681.7333 125.6126 694.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 35 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#consumer-access-to-query-unity-gateway-services-is-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 644.9208 431.5096 659.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#file-upload-in-genie-one-and-genie-agents-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 644.9208 336.8416 659.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 36 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#consumer-access-to-query-unity-gateway-services-is-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 583.0583 125.6126 593.8583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#file-upload-in-genie-one-and-genie-agents-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 583.7333 125.6126 596.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 37 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/unity-gateway#consumer-access-to-query-unity-gateway-services-is-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 164.8256 583.0583 222.0746 593.8583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#consumer-access-to-query-unity-gateway-services-is-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 546.9208 431.5096 561.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 38 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/unlock-powerful-insights-and-forecasts-predictive-ai-functions)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 546.9208 431.9926 561.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#consumer-access-to-query-unity-gateway-services-is-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 485.0583 125.6126 495.8583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 39 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/unlock-powerful-insights-and-forecasts-predictive-ai-functions)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 485.7333 125.6126 498.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/unity-gateway#consumer-access-to-query-unity-gateway-services-is-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 164.8256 485.0583 222.0746 495.8583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 40 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/power-real-time-applications-and-agents-document-intelligence)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 448.9208 398.5621 463.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/unlock-powerful-insights-and-forecasts-predictive-ai-functions)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 448.9208 431.9926 463.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 41 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/power-real-time-applications-and-agents-document-intelligence)
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/unlock-powerful-insights-and-forecasts-predictive-ai-functions)
 >> /Border [ 0 0 0 ] /Rect [ 57.02362 387.7333 125.6126 400.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 42 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#feature-views-are-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 350.9208 387.0851 365.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/power-real-time-applications-and-agents-document-intelligence)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 350.9208 398.5621 365.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 43 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#feature-views-are-now-generally-available)
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/power-real-time-applications-and-agents-document-intelligence)
 >> /Border [ 0 0 0 ] /Rect [ 57.02362 289.7333 125.6126 302.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 44 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#code-execution-in-genie-one-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 252.9208 255.0651 267.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#feature-views-are-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 252.9208 387.0851 267.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 45 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#code-execution-in-genie-one-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 206.2333 125.6126 219.2333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#feature-views-are-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 191.7333 125.6126 204.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 46 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-and-bug-fixes-1)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 169.4208 299.4896 184.4208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#code-execution-in-genie-one-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 154.9208 255.0651 169.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 47 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-and-bug-fixes-1)
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#code-execution-in-genie-one-beta)
 >> /Border [ 0 0 0 ] /Rect [ 57.02362 108.2333 125.6126 121.2333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 48 0 obj
 <<
 /Annots [ 33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 
-  43 0 R 44 0 R 45 0 R 46 0 R 47 0 R ] /Contents 144 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 141 0 R /Resources <<
+  43 0 R 44 0 R 45 0 R 46 0 R 47 0 R ] /Contents 147 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 144 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -346,562 +346,541 @@ endobj
 49 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#enforce-partner-guardrails-with-external-service-policies-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 742.9208 374.9066 757.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-and-bug-fixes-1)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 742.9208 299.4896 757.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 50 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#enforce-partner-guardrails-with-external-service-policies-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 681.0583 125.6126 691.8583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements-and-bug-fixes-1)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 681.7333 125.6126 694.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 51 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/unity-gateway#enforce-partner-guardrails-with-external-service-policies-beta)
->> /Border [ 0 0 0 ] /Rect [ 164.8256 681.0583 222.0746 691.8583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#enforce-partner-guardrails-with-external-service-policies-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 644.9208 374.9066 659.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 52 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-code-cli-is-in-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 644.9208 291.6811 659.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#enforce-partner-guardrails-with-external-service-policies-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 583.0583 125.6126 593.8583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 53 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-code-cli-is-in-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 583.7333 125.6126 596.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/unity-gateway#enforce-partner-guardrails-with-external-service-policies-beta)
+>> /Border [ 0 0 0 ] /Rect [ 164.8256 583.0583 222.0746 593.8583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 54 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/how-genie-ontology-powers-product-development-databricks)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 546.9208 380.1506 561.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-code-cli-is-in-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 546.9208 291.6811 561.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 55 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/how-genie-ontology-powers-product-development-databricks)
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-code-cli-is-in-beta)
 >> /Border [ 0 0 0 ] /Rect [ 57.02362 485.7333 125.6126 498.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 56 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#share-and-govern-genie-one-skills-with-unity-gateway-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 448.9208 361.1871 463.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/how-genie-ontology-powers-product-development-databricks)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 448.9208 380.1506 463.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 57 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#share-and-govern-genie-one-skills-with-unity-gateway-beta)
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/how-genie-ontology-powers-product-development-databricks)
 >> /Border [ 0 0 0 ] /Rect [ 57.02362 387.7333 125.6126 400.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 58 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/how-genie-one-reshapes-work-finance-teams)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 350.9208 303.0891 365.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#share-and-govern-genie-one-skills-with-unity-gateway-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 350.9208 361.1871 365.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 59 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/how-genie-one-reshapes-work-finance-teams)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 304.2333 125.6126 317.2333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#share-and-govern-genie-one-skills-with-unity-gateway-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 289.7333 125.6126 302.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 60 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#data-quality-monitoring-anomaly-detection-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 241.4208 319.3156 256.4208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/how-genie-one-reshapes-work-finance-teams)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 252.9208 303.0891 267.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 61 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#data-quality-monitoring-anomaly-detection-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 180.2333 125.6126 193.2333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/how-genie-one-reshapes-work-finance-teams)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 206.2333 125.6126 219.2333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 62 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#native-xml-file-format-support-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 143.4208 372.4571 158.4208 ] /Subtype /Link /Type /Annot
+/Annots [ 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 
+  59 0 R 60 0 R 61 0 R ] /Contents 148 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 144 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 63 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#native-xml-file-format-support-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 82.23327 125.6126 95.23327 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#data-quality-monitoring-anomaly-detection-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 716.9208 319.3156 731.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 64 0 obj
 <<
-/Annots [ 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 
-  59 0 R 60 0 R 61 0 R 62 0 R 63 0 R ] /Contents 145 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 141 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/A <<
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#data-quality-monitoring-anomaly-detection-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 655.7333 125.6126 668.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 65 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/transactions-are-generally-available-advancing-warehousing-lakehouse)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 742.9208 399.8501 757.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#native-xml-file-format-support-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 618.9208 372.4571 633.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 66 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/transactions-are-generally-available-advancing-warehousing-lakehouse)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 681.0583 125.6126 691.8583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#native-xml-file-format-support-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 557.7333 125.6126 570.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 67 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#transactions-support-both-managed-delta-lake-and-apache-iceberg-tables)
->> /Border [ 0 0 0 ] /Rect [ 164.8256 681.0583 222.0746 691.8583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/transactions-are-generally-available-advancing-warehousing-lakehouse)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 520.9208 399.8501 535.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 68 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-migrate-is-generally-available-for-sql-conversion)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 644.9208 427.3236 659.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/transactions-are-generally-available-advancing-warehousing-lakehouse)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 459.0583 125.6126 469.8583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 69 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-migrate-is-generally-available-for-sql-conversion)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 583.7333 125.6126 596.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#transactions-support-both-managed-delta-lake-and-apache-iceberg-tables)
+>> /Border [ 0 0 0 ] /Rect [ 164.8256 459.0583 222.0746 469.8583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 70 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#external-writes-to-managed-delta-tables-are-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 546.9208 425.4951 561.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-migrate-is-generally-available-for-sql-conversion)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 422.9208 427.3236 437.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 71 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#external-writes-to-managed-delta-tables-are-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 485.7333 125.6126 498.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#genie-migrate-is-generally-available-for-sql-conversion)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 361.7333 125.6126 374.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 72 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-relationships-are-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 422.9208 348.0081 437.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#external-writes-to-managed-delta-tables-are-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 324.9208 425.4951 339.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 73 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-relationships-are-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 376.2333 125.6126 389.2333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#external-writes-to-managed-delta-tables-are-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 263.7333 125.6126 276.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 74 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-3)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 339.4208 365.8101 354.4208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-relationships-are-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 200.9208 348.0081 215.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 75 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-3)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 278.2333 125.6126 291.2333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-relationships-are-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 154.2333 125.6126 167.2333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 76 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#adbc-driver-for-power-bi-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 241.4208 337.7271 256.4208 ] /Subtype /Link /Type /Annot
+/Annots [ 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 
+  73 0 R 74 0 R 75 0 R ] /Contents 149 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 144 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 77 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#adbc-driver-for-power-bi-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 180.2333 125.6126 193.2333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-3)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 742.9208 365.8101 757.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 78 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-2)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 143.4208 376.0221 158.4208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-3)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 681.7333 125.6126 694.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 79 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-2)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 82.23327 125.6126 95.23327 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#adbc-driver-for-power-bi-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 644.9208 337.7271 659.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 80 0 obj
 <<
-/Annots [ 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 
-  75 0 R 76 0 R 77 0 R 78 0 R 79 0 R ] /Contents 146 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 141 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/A <<
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#adbc-driver-for-power-bi-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 583.7333 125.6126 596.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 81 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#dataset-materialization-for-aibi-dashboards-is-now-in-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 742.9208 307.1141 757.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-2)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 546.9208 376.0221 561.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 82 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#dataset-materialization-for-aibi-dashboards-is-now-in-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 681.7333 125.6126 694.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-2)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 485.7333 125.6126 498.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 83 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#save-reusable-query-templates-in-google-sheets)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 644.9208 394.2036 659.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#dataset-materialization-for-aibi-dashboards-is-now-in-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 448.9208 307.1141 463.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 84 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#save-reusable-query-templates-in-google-sheets)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 583.7333 125.6126 596.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#dataset-materialization-for-aibi-dashboards-is-now-in-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 387.7333 125.6126 400.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 85 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#schedule-automatic-data-refresh-in-the-databricks-excel-add-in-public-preview)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 546.9208 331.6091 561.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#save-reusable-query-templates-in-google-sheets)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 350.9208 394.2036 365.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 86 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#schedule-automatic-data-refresh-in-the-databricks-excel-add-in-public-preview)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 485.7333 125.6126 498.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#save-reusable-query-templates-in-google-sheets)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 289.7333 125.6126 302.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 87 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-4)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 448.9208 376.9996 463.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#schedule-automatic-data-refresh-in-the-databricks-excel-add-in-public-preview)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 252.9208 331.6091 267.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 88 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-4)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 387.0583 125.6126 397.8583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#schedule-automatic-data-refresh-in-the-databricks-excel-add-in-public-preview)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 191.7333 125.6126 204.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 89 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#metric-view-window-measures-are-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 164.8256 387.0583 222.0746 397.8583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-4)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 154.9208 376.9996 169.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 90 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#request-for-access-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 324.9208 257.3766 339.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-4)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 93.05827 125.6126 103.8583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 91 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#request-for-access-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 263.7333 125.6126 276.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#metric-view-window-measures-are-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 164.8256 93.05827 222.0746 103.8583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 92 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#screen-mcp-tool-calls-and-results-for-jailbreaks-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 226.9208 346.1106 241.9208 ] /Subtype /Link /Type /Annot
+/Annots [ 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 
+  87 0 R 88 0 R 89 0 R 90 0 R 91 0 R ] /Contents 150 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 144 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 93 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#screen-mcp-tool-calls-and-results-for-jailbreaks-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 166.5583 125.6126 177.3583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#request-for-access-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 716.9208 257.3766 731.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 94 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/unity-gateway#screen-mcp-tool-calls-and-results-for-jailbreaks-beta)
->> /Border [ 0 0 0 ] /Rect [ 164.8256 166.5583 222.0746 177.3583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#request-for-access-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 655.7333 125.6126 668.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 95 0 obj
 <<
-/Annots [ 81 0 R 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 
-  91 0 R 92 0 R 93 0 R 94 0 R ] /Contents 147 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 141 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/A <<
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#screen-mcp-tool-calls-and-results-for-jailbreaks-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 618.9208 346.1106 633.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 96 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#filter-data-per-end-user-with-oauth-custom-identity-claims)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 742.9208 377.0686 757.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#screen-mcp-tool-calls-and-results-for-jailbreaks-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 558.5583 125.6126 569.3583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 97 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#filter-data-per-end-user-with-oauth-custom-identity-claims)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 681.7333 125.6126 694.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/unity-gateway#screen-mcp-tool-calls-and-results-for-jailbreaks-beta)
+>> /Border [ 0 0 0 ] /Rect [ 164.8256 558.5583 222.0746 569.3583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 98 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#external-access-to-views-through-the-unity-rest-api-is-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 644.9208 324.7436 659.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#filter-data-per-end-user-with-oauth-custom-identity-claims)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 522.4208 377.0686 537.4208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 99 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#external-access-to-views-through-the-unity-rest-api-is-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 598.2333 125.6126 611.2333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#filter-data-per-end-user-with-oauth-custom-identity-claims)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 461.2333 125.6126 474.2333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 100 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#governed-tag-propagation-is-in-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 561.4208 298.2821 576.4208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#external-access-to-views-through-the-unity-rest-api-is-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 424.4208 324.7436 439.4208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 101 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#governed-tag-propagation-is-in-beta)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 514.7333 125.6126 527.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#external-access-to-views-through-the-unity-rest-api-is-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 377.7333 125.6126 390.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 102 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#private-connectivity-from-serverless-compute-to-aws-managed-resources-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 477.9208 419.4001 492.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#governed-tag-propagation-is-in-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 340.9208 298.2821 355.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 103 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#private-connectivity-from-serverless-compute-to-aws-managed-resources-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 416.7333 125.6126 429.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#governed-tag-propagation-is-in-beta)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 294.2333 125.6126 307.2333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 104 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#the-discover-page-and-domains-are-now-ga)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 379.9208 312.7721 394.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#private-connectivity-from-serverless-compute-to-aws-managed-resources-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 257.4208 419.4001 272.4208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 105 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#the-discover-page-and-domains-are-now-ga)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 333.2333 125.6126 346.2333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#private-connectivity-from-serverless-compute-to-aws-managed-resources-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 196.2333 125.6126 209.2333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 106 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/unlocking-data-portability-preventing-catalog-lock-register-and-unregister-apis)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 296.4208 353.9996 311.4208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#the-discover-page-and-domains-are-now-ga)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 159.4208 312.7721 174.4208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 107 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/unlocking-data-portability-preventing-catalog-lock-register-and-unregister-apis)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 235.2333 125.6126 248.2333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#the-discover-page-and-domains-are-now-ga)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 112.7333 125.6126 125.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 108 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#cross-engine-attribute-based-access-controls-abac-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 198.4208 376.4591 213.4208 ] /Subtype /Link /Type /Annot
+/Annots [ 93 0 R 94 0 R 95 0 R 96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 
+  103 0 R 104 0 R 105 0 R 106 0 R 107 0 R ] /Contents 151 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 144 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 109 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#cross-engine-attribute-based-access-controls-abac-is-now-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 137.2333 125.6126 150.2333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/unlocking-data-portability-preventing-catalog-lock-register-and-unregister-apis)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 742.9208 353.9996 757.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 110 0 obj
 <<
-/Annots [ 96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 
-  106 0 R 107 0 R 108 0 R 109 0 R ] /Contents 148 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 141 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/A <<
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/unlocking-data-portability-preventing-catalog-lock-register-and-unregister-apis)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 681.7333 125.6126 694.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 111 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/lakebase#lakebase-snapshots-and-backup-schedule-apis-are-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 716.9208 355.1151 731.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#cross-engine-attribute-based-access-controls-abac-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 644.9208 376.4591 659.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 112 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/lakebase#lakebase-snapshots-and-backup-schedule-apis-are-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 642.7333 125.6126 655.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/product/2026/october#cross-engine-attribute-based-access-controls-abac-is-now-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 583.7333 125.6126 596.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 113 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/lakebase#replicate-data-in-and-out-of-lakebase-with-postgres-logical-replication)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 605.9208 268.7961 620.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/lakebase#lakebase-snapshots-and-backup-schedule-apis-are-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 520.9208 355.1151 535.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 114 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/lakebase#replicate-data-in-and-out-of-lakebase-with-postgres-logical-replication)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 544.7333 125.6126 557.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/lakebase#lakebase-snapshots-and-backup-schedule-apis-are-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 446.7333 125.6126 459.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 115 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/now-ga-building-permission-aware-databricks-apps-behalf-user-authorization)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 507.9208 470.7016 522.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/lakebase#replicate-data-in-and-out-of-lakebase-with-postgres-logical-replication)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 409.9208 268.7961 424.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 116 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/now-ga-building-permission-aware-databricks-apps-behalf-user-authorization)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 446.7333 125.6126 459.7333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/lakebase#replicate-data-in-and-out-of-lakebase-with-postgres-logical-replication)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 348.7333 125.6126 361.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 117 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/ai-runtime-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 383.9208 354.6436 398.9208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/now-ga-building-permission-aware-databricks-apps-behalf-user-authorization)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 311.9208 470.7016 326.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 118 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/ai-runtime-generally-available)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 336.5583 125.6126 347.3583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/now-ga-building-permission-aware-databricks-apps-behalf-user-authorization)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 250.7333 125.6126 263.7333 ] /Subtype /Link /Type /Annot
 >>
 endobj
 119 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/whats-coming#ai-runtime-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled)
->> /Border [ 0 0 0 ] /Rect [ 164.8256 336.5583 222.0746 347.3583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/ai-runtime-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 187.9208 354.6436 202.9208 ] /Subtype /Link /Type /Annot
 >>
 endobj
 120 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/databricks-ai-runtime-nvidia-train-fine-tune-models)
->> /Border [ 0 0 0 ] /Rect [ 261.2876 336.5583 327.8696 347.3583 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/ai-runtime-generally-available)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 140.5583 125.6126 151.3583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 121 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/introducing-private-network-gateway)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 300.4208 390.6386 315.4208 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://docs.databricks.com/aws/en/release-notes/whats-coming#ai-runtime-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled)
+>> /Border [ 0 0 0 ] /Rect [ 164.8256 140.5583 222.0746 151.3583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 122 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/introducing-private-network-gateway)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 226.2333 125.6126 239.2333 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/databricks-ai-runtime-nvidia-train-fine-tune-models)
+>> /Border [ 0 0 0 ] /Rect [ 261.2876 140.5583 327.8696 151.3583 ] /Subtype /Link /Type /Annot
 >>
 endobj
 123 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/nearest-join-scaling-vector-search-databricks-runtime)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 189.4208 331.1836 204.4208 ] /Subtype /Link /Type /Annot
->>
-endobj
-124 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://www.databricks.com/blog/nearest-join-scaling-vector-search-databricks-runtime)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 128.2333 125.6126 141.2333 ] /Subtype /Link /Type /Annot
->>
-endobj
-125 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (mailto:matt.turnbull@databricks.com)
->> /Border [ 0 0 0 ] /Rect [ 57.02362 76.15827 177.3071 86.35827 ] /Subtype /Link /Type /Annot
->>
-endobj
-126 0 obj
-<<
-/Annots [ 111 0 R 112 0 R 113 0 R 114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 
-  121 0 R 122 0 R 123 0 R 124 0 R 125 0 R ] /Contents 149 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 141 0 R /Resources <<
+/Annots [ 109 0 R 110 0 R 111 0 R 112 0 R 113 0 R 114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 
+  119 0 R 120 0 R 121 0 R 122 0 R ] /Contents 152 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 144 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -909,14 +888,59 @@ endobj
 >> /Type /Page
 >>
 endobj
+124 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/introducing-private-network-gateway)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 742.9208 390.6386 757.9208 ] /Subtype /Link /Type /Annot
+>>
+endobj
+125 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/introducing-private-network-gateway)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 668.7333 125.6126 681.7333 ] /Subtype /Link /Type /Annot
+>>
+endobj
+126 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/nearest-join-scaling-vector-search-databricks-runtime)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 631.9208 331.1836 646.9208 ] /Subtype /Link /Type /Annot
+>>
+endobj
 127 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.databricks.com/blog/nearest-join-scaling-vector-search-databricks-runtime)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 570.7333 125.6126 583.7333 ] /Subtype /Link /Type /Annot
+>>
+endobj
+128 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:matt.turnbull@databricks.com)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 518.6583 177.3071 528.8583 ] /Subtype /Link /Type /Annot
+>>
+endobj
+129 0 obj
+<<
+/Annots [ 124 0 R 125 0 R 126 0 R 127 0 R 128 0 R ] /Contents 153 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 144 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+130 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 672
 >>
 stream
 xúu’Àj€PÖ·πûB√ñRÏ„}K¡ri É¥•È8≤úbŸ»Œ oﬂΩºLrh©¿ﬁøê˙f{r}ws7léÌ‰«∏Î˙cªﬁ´±?Ï^∆Æo˚ßÕ–îYª⁄t«Û›Èø€.˜Õ$?ºé˝ˆnXÔö˘ºù¸Ãáá„¯⁄~∏<]ünÓñ√·Û’Óyı±ô|W˝∏û˛Û¯·eøÓ∑˝plßÕb—Æ˙u~‰~πˇ∂‹ˆÌ‰ﬂ3Ôo¸z›˜ÌÏt_Ìv´˛∞_v˝∏û˙f>ù.⁄y‹.ö~X˝ı¨Ã.xÊq›˝^éÁwßy-≤K’≥™•j≠⁄™ˆ™£Íã™øT}YıU’◊UﬂT˝µÍ€˜.ïøT˛R˘KÂ/ïøT˛R˘KÂ/ïøT˛R˘KÂ/ïøT˛R˘KÂü—?;5˝9≤ÈœëMél˙sd”ü#õ˛ŸÙÁ»¶?G6˝9≤ÈœëMél˙sd”ü#õ˛ŸÙÁhÊBø¿/Ù¸Bø¿/Ù¸Bø¿/Ù¸Bø¿/Ù¸Bø¿/Ù¸Bø¿/Ù¸Bø¿/Ù¸Bø¿/Ù¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Fø¡oÙ¸Fø¡oÙ¸Fø¡oÙ¸Fø¡oÙ¸Fø¡oÙ¸Fø¡oÙ¸Fø¡oÙ¸Fø¡oÙ¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ùü7ƒy`W`’Ω-°Óes?ùˆ·iÒ`ÂlÜ˛meÓw{ú¬ÔÉ∫ûüendstream
 endobj
-128 0 obj
+131 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 6216 /Length1 9204
 >>
@@ -952,16 +976,16 @@ I9–jGµh)j_T!iÊS	^6Veı˙!≠’RII}5$ÃWLêú´p…í·ê)∆2é
 ﬂäü¬Ø‡À¯…"êÒ˘»ŸMû"QTî∫ãzÑ˙8≠:≠)mE⁄∆¥©¥#iøLØIÔJø+˝L˙≈Ùœ%Yíz……Ä‰à‰…sí≥í˜§jiµtR˙àÙÈµ}õ±"c8„`∆ﬂÀx1„ıåw2>»¯Kf s<Û±Ã?ddπ≤…˙e÷≈Ïålc∂#{(˚hˆKŸüÀ\≤6Ÿ=≤êùì}êìïcÃ©ŒYñsŒ9ósÛsKsEﬂVÖ6ÉGÌ≥ªﬁﬁ(·;=√˜“¿W°ß±1Ÿá˙+ì}Ç2∞,ŸßP∫òÏßAFˆj≤üˆtW≤/Å8∞;ŸœÖº/*ˆq¿W&˚ôêœiì˝¸¸∞g¨˚≈ ìïÏóŸZÅ∆–‘|£êiO¬{mEõ¿#±hæª—¯çMÇ˘~ñá“£	ËÔÅy~nÊ&Ä^'¸õ àù0«CO á 7Ô1Ñ˘8X@j´\)Ï;Á-
 ≥√ ”.¿∑SX13z†¬ıßﬁ!X; «»	ßÊÇ–Ë≠ÈÁ1ÍÁ1.∆–{«·˙ö›SÔÎq5¿Ë8öx%°+v	2“£NŸÔ˜_chÃmVD–.x	R‡ÁÀø"∑A¿œCÏÎr¿*^/¸(œÒ –µ¯Á•¬K’	Té Â#º∑Âˇ ﬁxn¸üN¯øq‚siw¢ˇ: ]lendstream
 endobj
-129 0 obj
+132 0 obj
 <<
-/Ascent 992 /CapHeight 700 /Descent -310 /Flags 262148 /FontBBox [ -55 -280 1238 978 ] /FontFile2 128 0 R 
+/Ascent 992 /CapHeight 700 /Descent -310 /Flags 262148 /FontBBox [ -55 -280 1238 978 ] /FontFile2 131 0 R 
   /FontName /AAAAAA+DMSans-Bold /ItalicAngle 0 /MissingWidth 538 /StemV 165 /Type /FontDescriptor
 >>
 endobj
-130 0 obj
+133 0 obj
 <<
-/BaseFont /AAAAAA+DMSans-Bold /FirstChar 0 /FontDescriptor 129 0 R /LastChar 127 /Name /F2+0 /Subtype /TrueType 
-  /ToUnicode 127 0 R /Type /Font /Widths [ 538 538 538 538 538 538 538 538 538 538 
+/BaseFont /AAAAAA+DMSans-Bold /FirstChar 0 /FontDescriptor 132 0 R /LastChar 127 /Name /F2+0 /Subtype /TrueType 
+  /ToUnicode 130 0 R /Type /Font /Widths [ 538 538 538 538 538 538 538 538 538 538 
   538 538 538 538 538 538 538 538 538 538 
   538 538 538 538 538 538 538 538 538 538 
   538 538 235 309 367 857 604 902 781 197 
@@ -976,7 +1000,7 @@ endobj
   571 604 490 470 272 470 579 538 ]
 >>
 endobj
-131 0 obj
+134 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 684
 >>
@@ -991,7 +1015,7 @@ xúu’Õja∆ÒΩW1ÀñRÙùÛïÇ˘h ã¥•ˆåé©GuëªÔy|$y)ÌÄûˇ83¯Cg|˚p˜–oéÕ¯«∞[Œªc≥ﬁÙ´°;ÏN√
 ø“Ø+˝
 ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø—o˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝ø”Ô;˝–˝–˝–˝–˝–˝–˝–˝–˝óqŸÿÿyo{hyÜ\QÁ≈x^<X9õæ{€ù˚›O·ıŸ¢±endstream
 endobj
-132 0 obj
+135 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 6234 /Length1 9348
 >>
@@ -1030,16 +1054,16 @@ F§_G Ä|ñSÁ†ú|Çs7Åú<ı‰dyYéÅÂo∆´=gìR‘Nˇ&a‹Ôì.r?yå¸Çú•*(3Âß"‘5E›F=H˝ÇÆ°õÈmÙ
 ım,∫©Ë˘¢_WGäªãW˛áRLbÑ]yó¯Õø√w∏ñc‹è∂⁄äISÆMaª&◊¶¡øœµEXóü»µÛpùÃµ≈PÖz⁄≈‡ÇV°MÚ1érÌEòﬂÂhí¢ÙI)‰„Æ"¥+¶ ◊Æ‰≤7ËÜM∞V¬FÃº∑·s÷bEhpˇ+§V·˚ò¬v'ﬂ√çrP*ÿäÌ´qú€Üc[ë_˛mEà-8∆Ao≈ıƒ¡M„sˆÆ¡ÒNÙÇD–3z¯y∑bﬁﬂçt÷¿ï∑°˙mè∑	«U»ã´R+>}µÈn¬øiÑ∆^3xÒb∞5 SUÕ”U]Bw!ù8Ú—âwﬂÁrrÒ€≈‘€êáÕ∞ìóU–ê
 -iÂuß¬u0Ö∏™À8ÍB¯M∞«&xå§æa7Ò´0æTükê>q%å#ˇºΩ∏^Nkê≥U®NOú∂-ËóPä=z.*s?‹óÏ~èìŸ=ﬂ}˛∞ÜNendstream
 endobj
-133 0 obj
+136 0 obj
 <<
-/Ascent 992 /CapHeight 700 /Descent -310 /Flags 4 /FontBBox [ -62 -260 1095 967 ] /FontFile2 132 0 R 
+/Ascent 992 /CapHeight 700 /Descent -310 /Flags 4 /FontBBox [ -62 -260 1095 967 ] /FontFile2 135 0 R 
   /FontName /AAAAAA+DMSans-Regular /ItalicAngle 0 /MissingWidth 551 /StemV 87 /Type /FontDescriptor
 >>
 endobj
-134 0 obj
+137 0 obj
 <<
-/BaseFont /AAAAAA+DMSans-Regular /FirstChar 0 /FontDescriptor 133 0 R /LastChar 127 /Name /F3+0 /Subtype /TrueType 
-  /ToUnicode 131 0 R /Type /Font /Widths [ 551 198 360 551 551 551 551 551 551 551 
+/BaseFont /AAAAAA+DMSans-Regular /FirstChar 0 /FontDescriptor 136 0 R /LastChar 127 /Name /F3+0 /Subtype /TrueType 
+  /ToUnicode 134 0 R /Type /Font /Widths [ 551 198 360 551 551 551 551 551 551 551 
   551 551 551 551 551 551 551 551 551 551 
   551 551 551 551 551 551 551 551 551 551 
   551 551 266 250 291 804 580 786 734 159 
@@ -1054,7 +1078,7 @@ endobj
   496 556 458 427 234 427 550 551 ]
 >>
 endobj
-135 0 obj
+138 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 688
 >>
@@ -1062,7 +1086,7 @@ stream
 xúu’€jQ∆Ò˚yäπl)E˜¨S"‰–@.“ñ⁄0∫MÖ: ®y˚Óo>I6•–ıü˛¿ã5π{ºÏ∑ßvÚ}ÿØ˘‘n∂˝z»«˝yXÂˆ9øl˚&uÌzª:]Œ∆Ô’nyh&ÂÂ≈ÎÒîwè˝fﬂÃfÌ‰Gπy<ØÌáõÒ¯tˇ¥Xˆ«œOyΩ=Ô>6ìo√:€˛Âø,Œá√ÔºÀ˝©ù6ÛyªŒõÚCOÀ√◊Â.∑ìΩı˛Ãœ◊CnªÒ<ëª⁄ØÛÒ∞\ÂaŸø‰f6ùŒ€Y<Ãõ‹Øˇ∫ó∫+æÛºY˝ZógßÂòóN•ªi◊°ªÒ˙m†◊”ıx]´Á≠jØ:™æ™˙∫Íõ™o´æ´˙æÍ/U?ºw™¸)U›U-UW˛T˘SÂOï?U˛T˘SÂOï?U˛T˘SÂOïø£øõ˛2J”?˛˝eî¶øå“ÙóQö˛2J”ﬂ·øÎË/£4˝eî¶øå“ÙóQö˛2J”_Fi˙À(MÕLË¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~ÖﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~á?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛ÀÜ∏lÏ
 ,º∑5¥:CŸP„VVŒ∂œoãÛ∞?‡-|˛ îõ°lendstream
 endobj
-136 0 obj
+139 0 obj
 <<
 /Filter [ /FlateDecode ] /Length 6331 /Length1 9436
 >>
@@ -1102,16 +1126,16 @@ _ÈÜ ¶ªˆÌÎ‚Õe|ŒÄX·$&´˘÷J∫ÑH¥‰Ô±%™}˙M¢O¨ËïTnâa3˜^ÑÑ5Œ‚“∫≠N‡C^æßÒjEø˛”≠∑
 ”_ÅπçPz`.°ºÖÒ22‚£H	c™Â”Y(üJC2–Géﬂ@j¸‘EtÅßÙ∑CiN˙E˜äh¸ÌCá—„pªöƒœ‡S¯jÂ§¢T7µâ⁄A]O=N=K}B{ËN˙˙]˙\ä/ÂP ·î{RN§<ìÚZjvÍ°‘˚Sﬂ•â*D!Q∑Ë´¢Ôâ~$zMÙëàä‚Ñ¯&Ò3‚è“<ii3i◊ß›óv2Ìµ¥≥i””“”≠ÈæÙP˙MÈOßía ŒÿüÒ?ô≤Ã ÃﬁÃ˘Ã}ôOeûñdK6HˆKÓí¸6ã “e˘≤˙≥Ê≥nŒ∫/ÎÉ¨ÛŸûÏ-ŸSŸ|ƒç¬≠I∫§^4ﬂŒEœìZ
 ˘ÈÔ8ÆM÷1*∆ödùBŸ8?Yß¡2$Î)kÊ§"˙~≤.Ç˚Ò·d=π–∆d=ZÕ…∫ÚªêP«iêÈôíıtË/M÷≥◊Ãë°4îîBF≤^D≤:‘éf—4B3ù;‡9Ö∂¢@'öÉvX`+GPo·{»(ôUé∂C}∆„ºï∂¢´ÅOZÂ®ÉÁ∑ùß⁄T€AC¸m⁄yòI¯láH8L¡sz«aº"ßâÁ±¬¡r˜n®œÛT≥0Z2Z¡¶ïÙ˝pùÖø)ò1 ΩV‰Ö¬@m≤ôXßæ˝_∞R;‘«°6£ÛWhU~ŸÃ:XqÌ·ıÏTé¸ˇ*qB≠zF·y%áVò?ã&alÑßØ0wñ◊Ø≤‰+m7¸…å´…/@EºFzâ∆„ Á(ËO¨B,kÈ¶A£K=F>f˘ú[ÙW>O·ÂÉ?L˘˙?ÕÖêCendstream
 endobj
-137 0 obj
+140 0 obj
 <<
-/Ascent 992 /CapHeight 700 /Descent -310 /Flags 4 /FontBBox [ -60 -262 1139 970 ] /FontFile2 136 0 R 
+/Ascent 992 /CapHeight 700 /Descent -310 /Flags 4 /FontBBox [ -60 -262 1139 970 ] /FontFile2 139 0 R 
   /FontName /AAAAAA+DMSans-Medium /ItalicAngle 0 /MissingWidth 547 /StemV 109 /Type /FontDescriptor
 >>
 endobj
-138 0 obj
+141 0 obj
 <<
-/BaseFont /AAAAAA+DMSans-Medium /FirstChar 0 /FontDescriptor 137 0 R /LastChar 127 /Name /F4+0 /Subtype /TrueType 
-  /ToUnicode 135 0 R /Type /Font /Widths [ 547 369 215 780 547 547 547 547 547 547 
+/BaseFont /AAAAAA+DMSans-Medium /FirstChar 0 /FontDescriptor 140 0 R /LastChar 127 /Name /F4+0 /Subtype /TrueType 
+  /ToUnicode 138 0 R /Type /Font /Widths [ 547 369 215 780 547 547 547 547 547 547 
   547 547 547 547 547 547 547 547 547 547 
   547 547 547 547 547 547 547 547 547 547 
   547 547 256 268 314 821 587 822 748 171 
@@ -1126,80 +1150,87 @@ endobj
   520 571 468 441 246 441 559 547 ]
 >>
 endobj
-139 0 obj
-<<
-/PageMode /UseNone /Pages 141 0 R /Type /Catalog
->>
-endobj
-140 0 obj
-<<
-/Author (Databricks Digest) /CreationDate (D:20261215071912+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261215071912+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Databricks Digest: October 2026) /Trapped /False
->>
-endobj
-141 0 obj
-<<
-/Count 8 /Kids [ 12 0 R 32 0 R 48 0 R 64 0 R 80 0 R 95 0 R 110 0 R 126 0 R ] /Type /Pages
->>
-endobj
 142 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2697
+/PageMode /UseNone /Pages 144 0 R /Type /Catalog
 >>
-stream
-Gb"/(968iI'#*[5oI9*o[BT`,hOEjk=][Vl-e?dPI%_rj6;/"3P-Ug357N\g+[r\NO1)?L/QZ'f"SUmAmLS+b",_TPr(f(uo*P?\'*H6_nd*Gc/kiG,E\dK4`.2gH!oF*sGi[kEE^%Y9Z-WeJ(e,ZnO[jZSq;=Rgi:5Dr54Vqkd*VM1U`Q4)j?bcq3MA_U\G]Slnm0,"(HVM`mubD0Je2"2ieN(pYCn1ZXp`@M?Xl9nOm?^arE;aZ_gL[EZ\S`Mj?[]O[usk%G&-?`j2;Iq(\DJa,Et8Rn"j5=XUQ[oZe!fug2!f\^%BV9+7VrmM\/9IE##V]<"S%M`dg&MpN-ftA?:c"^^1Ml=$I`<8qRBr)9.m?'>L?]1GM=h3i48Hj#Wct13onXUR[7BrWOY+@.L@Y2Xr2RI#PSU4VsB/SrWT+1,fV4j<,`&arF@r[^mmG7b;KTX/RLu;srCTU/k"@3YdD)nJq?#H%\Yi0Y961"d)SCa2@g@N*O4_CFOsaH`If'\fS8gDO0oqbD"1sga<\pQugo6)c]7qK6hp0M2YB;i%(,B<$lT:<DMKKq?p9G/;m.M.bno[S>L%M$:QDD$>%Jd8l?7&!ch;!MHI[H-??JD\H=CqMrt//-07'a[B5gh"4Hd3W,!Qu%McCJSV#=g:t4Q%'@D`[mJ5kqh2)'=?`>,-QI93PN2eJch"]#:U\qI>V(`1LbB[AZ*Bsj$n1F3+<T@P$dRfsn$IS9o0Ygd_D.>FS/-OrT9Q#BaY(q3#?u4cbE-/?nX:7p4$m%?>`b8\l5YG+CW>sf],+dbO`#KDd<&4T8CU^j)Eg^"=F!a07&47b,V=kD4SuV7W)[Di;=p=L7pO6.XSdP6pb3&u)02dFq*c#^Kd##ndJb<,GV`f]pM+j3#NDu;\V0^,arc8sTZ<kF`+]2jWXD=6M;+=PeBIn$Mo/KMK4:+lX(NH04/CedT!/(3;aQF2L)4usC2UY%nW6.M=W;*`br(2>:7g7R$Xl\5>`$L9jlWf\)65IR7NSFF,%`Urb'q:%05.SmMk4;&k[88A=iM%kqM=m,_X_O8df7WMqOWF?C4@o"TgB>6i&][;qA%Ju+.Cuu>cpWQYJPq6!%#DGBj"t%/r#Eo0lnRC+H!pu@,+bW5%5?E&$gVpn7F".rF@/MWf;G=9_u4WKRD+5\b?8H*]Q*I\EGSKA"34EuUq3Y-AQ,6,iS=S_1f(V5FZ;RVh_&$#)7+K2QMg,"``MZ'/#A"7(-_Y*A@/rB^(?02.0kIm;\'U2*L@em/<f4_VN-`aYl#P;]HO.@%7\9+<>:'R>mH?N/n0*rY%sG)#i,4j)E&![N$5W$fGHIaW/%?u<4a\nq>g8Y3]2aWS4&!KCD?98I'@eND4*$5+0E/pdqYo/r=>@AFK.>gb]4o1HUZr&)<Y/1FsP`.d^Vb]cHrj)PnhJG=N8$J7(h^-r>TFr<;T1BOcRN?Gb@,:hnsmPgud/;XQ\ktabV+Z3".lRr'^FQg5fctVsrj7mZ!9'qY8l9Q<jppDtS1_^E.L@UJcTN+2VX+J2b$PKDWdXf;m*l2mp/H:NS<Z2D[jYRG!Sp+_IU+R$f,[cra)2YPD(?>2"q,QU>7DCRUHVS(lh=/hXnDhFq6M)0b9&I@7Z"]^;J2Nj:9-fm=J!oSiB!-L+mk.."")9bm#r3tuWZGs/4aJA%^rFfhXDklRX9M+`%L\sj;h$iO,eZa3hDY;Cm"-@<F\LJ\[#nPiutKqlQdA"Dg(I4MYD2FcH#heOtc>HV54?>I/<cS4Q\P3BHR<b?jA7albNcf`IYO0>u*LPo+`B75itK$iU7TM]d@H`.G0G;^k!/CkrK'om(r*34S(SNcMID,02f*rNCWF5tfXo@uU:P4c[5$--,F3!RZoM;BkiAY#/>W/jKf2;g^2P9"!>JVJnt)Y)O/Fa)X:,V^odM1DPQFJmFMWZ@VO?T\O_d/-%UrE]9jLU!3+8+2kW]/c23F)8`"32Jpg>T$[L<oM8^=Y&VifqPZnKH"<t'-<LN[%/#5/6#hIH(9^CRq5lBS(]_`B%Gg'L7YhBh6h0*r7-bb\lqs7F"8u<;B>3'mu\Fsc]n\XreB9?@O>TPj$[8<Rh_asE[D5(m6T)#W]dNsn%(O60HiiSl"t?jK*FPu\9J_%9O'\B3"ao`jd?#W/T1nGd`(A:-a*'aanR9;p#;Wg<8-%Ip\l*P(OoN,ob(nc'r`>W?,@=M7D0<Xa1SQ0EC&Kf$tucQqjo=SL7lg?`Zst%k2pDC>Q(/ZiUd20.95skbHM(:nkpuS&JA*h5i6A-$aGG)9'3$B<_9lmR0u#\Q?dOOVs@-.YAa8Ld^Xb[1/m?be[?=O_P+YD.NMEXS0'l)Ii;Jg8#/Rb32W^Ok,4Mp3k*=IKg:k.@,7JR`:]ki>#QC,+V<#aV\,/9/%p-/$_njJeT(c^>]%&!/1`?dT:nFjM4\+c,<IA>mG=)@KqW`JN1jACY2;!@A>hINX(A.]Wb2Cm;W$7g8*W82+&DB',\a>aR:cPEZ4NuV-jEf=o&I/Y4,1IY+NV]Ef:KVB;jcO8kN4ZYPA,o\NFj^,(P9msN9i.eA8S]Q68T]gS6@Ma8sN2OMJ#:+R.5gLpeN->COrRphmHnqAgTo_6aa`6;gh\tq)M%H4G:Q8Rb8j'0K&ok(FGjW['i=+#E^a+$0/BjGd&3[`*Se:os<o`$n/TP'h3ZRi+N(m~>endstream
 endobj
 143 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2539
+/Author (Databricks Digest) /CreationDate (D:20261216071954+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261216071954+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Databricks Digest: October 2026) /Trapped /False
 >>
-stream
-Gb"/(gN)>a&Ui84oLfg0UHo09i$E:_O2nj]O2ma;<aP=u;inp4DbGW@p"uYJ;'bOk4NNb%lr6lcOt702maL!i%nR*/r_`EXPlP_=nCRCK."fJGBLkHl>f5Z4p=kN-@?eco!('g,if&%DX)M4YA!/*O![8A4`?KmF=p:rKB%9S.,S#tcJg:mQi+WJY/7Kl\P;jQ&MHLW+8k$V;Yt0s9ic0Pp&W)[<:Ic$1ZS7&K2NH1@"DK:N?K5-S.&RZ9]@3"_E@PA'@6]oLCu(-e1VlTr;\>(#Js(ZSLlK#B7X?"mY@26cCG?jq4W8P%Hi56sfk`H3-jbnX[X\T.30#_d4D)IM!(06Q.)q4MKSO_r8qJ0\@8UJrfjF5X5_P%ESnV\\p.cNOfB1ae_n1;u[.uL/IYG`O2VLP%1lX3KJr($L'>d6:a^JTjPE[:;Nt:8q=ONfV&E_:7R$meG[D2hZ9ohmCA!5]J,[jqsprCnnNP*<u)DI)uL^5UeIh8B:0JOFpi6uct:D$kE9W&@fG3[#"@1A,cb#6BC]5U[fO;69G<M&<XJ-gTtG?<jn1jN@=\A%qB\gpG,k"=\+l,:3.?I,<ZQ.EIs'!%g);Ce\\UGSA=o>j<f3VG/r<j!1AaX06aU@!/]pGe%d,dnDm&hd&+Z(JNbV04YbJpE)B(>5dq8S8-ZnaDYjE@8AtBBM34++Li3\GU;kZZ)fa9cdOZ5$8;3`T&Vg;eCr>KXa-P\3]>[))e^7LE6@/"S>oZ]e-$_eSPVBKT!EX3hm1P@o$Kf``WY9f8fnr%!`[`+SRDI!4WL,:qX.G[W(AY_X'$[:0F\.IT32H$Ou;+B[qQ4D1N#U@2B:X+76@I;2dM*NXl_M^.8.,?/aWmmRX0m'B1I;aQ6=gm$#Grq-@X6@h(9;D"8)pgFCR`2nDl]X2rK>BJB+t(S'rg6Tgl*0&hZX4*:;C?%*l<[Kep;I_!"%s4f_%DP0Bf<3-&meR[]9f#*QKBJa+r06'.B<bC+^*Wh*^-C_!D%Z%c$,?erD^Q"DQp@(4;q8E#[rVB/PG/Z2DpO/&KeK&s@@iNJTk8m,@@kN2i"Ha*+8D)N"O0D94i&XXkMpP.^&!lc1JUEKgke9D7=1J4MAe[VS.<[uS'oXrNLY45/GdtEd-c2,\?5rUD6h,EOY-\)YX$#muBWTppkN?BrP<U58S6mF4IKBM<r'u/hV'HJ>s4DKD@G']3L[A]/_$o@6<PTt5+/"f[[KL@Z"b!\SZbnVLFaasD5Jq[(`L7C:;g(2&COX4-_B<+>0&Au!/Q?R;6+1Y0ff&+&I]7AZ!*@UIHhlT.+OXS:;Yo/dpa?$Y`3N^L!]cuAST#*`W[CZO"LDh.DS:VqF]U/crdYMso(hZK?b5=7+<jO@WIl!scRTeRa+=-]J^$JIV=%dB,)bU94*DIsk@ToZYca*[/&Z)KO7)=W].3)m+!*iN4A\#UYPrA77.M<$`2O8,06@YKjlRUHpZq]=d[D3o`+*s4Se)nGl+_p]"L@*&L"SPqP$MMSj*>8q+Icu@b1,mIq\@sE+T7s*YDc6WB_2c+6IV^rEj:`2M.M]FGH$&3Y<mD*jn-S^f4m.k;@L^28nH#.fVEgW>ho#S7CsbMq(.kD?D02k'f&RmhKs?&qX.9s!I]*DF01DXH`+>u1I`$40O4eT)`7V,AQi"k>p7rW\fQleM3p:%?+!iQ8'dNF(l;<ug7_kfLLGMgdXK\<q\GqK("'1u@&`eLe;\[GLGV#.Tg,u-Y8]0&=8BGF/:#6IgEh3a?(I%Ye2:>k+0'_2#js$WRhpc[iWhZlo`ZgoV_C/JOaAp>HH(ig$O'b2)I)Yl/=bIl[Wf!T^/0IKY``#KF.^U=pjYS>4L`_=eNQ)jSgR&M*=^k`'.!5q81s+_$1^\g\T6[2N796o/F0ZKKs?8G\Q)[Y_r'cAT)c+R[$56b*LP4-1blFQla!c9^GC"4QZ]3aLH2$-EK=M=7N;9?[,oh[7eb5EMS`\AeN\(`Ms?t;gk-Q]lWYm6bXOmQ/F,Y0_9o^g_HP$Di#?MSO9:UY?'DK8p:"63i3LP]h<1tto6f.MlshXomr1k!1hpKlhS><HV*kngK'-p@77V9Uq($`0I`;H(ib*k8\G4BeMEn-PnH[DFEQ:-_R2PBuGH=cEYV#:#B=JWLY`l?@o"`]Ze8f<4_(sj$^/Y\N[=8[3M7NZ>'ti@9+G/K3=]c-AP7:Z-ghhXk)SXt#5]'P54qD1+i$/oL0.4D4G%H`ji2Wo)7&>A`Z1E#_[@N/)2Kbj]%gC>0kD&L+]'(D_4aApL&Y4S<c]U+K)SRXnEqb)'NS^pOC7-G3b`Zlt(FPA8eFS)/(#m0uGgR\:PcD,HBPu]O]@t@_Uk[\/=CNPKl!HqAooX*QDj5'rLLHJR@oE"P&#K4Ao;EHAmr"6q[2"#/%C-cM:M`OnR_%mCYd4"_<\PXh%'8^M(9V4TH1=;lqOUYn3feWu"+#T';kft(RQ@XreE\;c)+Tbt&ctBJ$bS(jK>hj)b#D$g<.&(E>pDk9nbj2$&roK^4G2>%!?SYZqZ~>endstream
 endobj
 144 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2446
+/Count 9 /Kids [ 12 0 R 32 0 R 48 0 R 62 0 R 76 0 R 92 0 R 108 0 R 123 0 R 129 0 R ] /Type /Pages
 >>
-stream
-Gb!Sm9p=>A&\[L3o[2@5$pasmaDKKL:MnY+fULD<QWtXGOq<8!Q2i5shkpKQ,0-"h9M-&1;H#GO"6$$PU#50RLd6b\`;_G>J=dYIQOa3i"H+!+)GjNu_Yms;a,E7p&X"IL!YXT/B/JpWNQ\Ue%C.P2JE8><;O.<:7_n;e=Zp7O8AcuM+:D<``]8`fQ:+$+Agnb?e1@9o+Y8P,Z%N9p&uQV-,XITinTZ;edYLdLB#>HWJhX+Hm59i6!JsAL_sSc\dPPSjfPhfZ7^aAYe;Qg^OqO&j@uLP!'IV;4qe2e7!V\X7*Gng:Z/26apS6?ti`42\1P@O!;8a7>J.0Kg%S3*ZbhW;+)<l&oNIiR:WEYr!@@62]W:3!G5N@N-_#0b_RI3i-]]YS6)d.PHn6W8OZ%%AE^L6Sq]Bt-&,Z!pL=i;^0`gFC.Y7@=1)WWV>o('"%&'OgU_BAD^I4VI+M?]e/9#ep4r@qID<0fs-MrARb1Gj-5d<3;Wc'*[s%-%RIU-Z^e6OJ8]:Q9E`Q\FJ!V]e!AjMGV*PQZ8rPPDEkce8H(6*F=pOBfU-^2:J]ZJ\dK3e58k-STC;nO<k<e&N,g9!@E^D1jXR=,AJ*Jf=`u[_`.l?s]4Vm%SaRh`('=?OMZ[g\g>Ng[C=IO^q%F3AM9`IQTY?"MZl=DR1I]0h*!d4a!QU+Ef^)38_bTk)]4Wh`T]i6SCn</tlW(!PdWp5=d,[PSXh"GCbJn(T(%3]lS.`kWjI`QoF2\<!(dUd_#_>1ie@q-Ymr<[1r,8(B1nVs6eI4[Ut,RaGQ+B%LS@BNef#N>[tq'hJ\>u,8QEG(ZEZZJ*?%$g%#3(.4\O?$l`$S?6cXg+jb*C=Z\)+?o<b/0@?WHaKJ\DR3*GqUP-%\?:/Krj2.%]K/r@NVmmaefH"d=.A4WK%_dunP1*'$7t&n+53abpe6cGJ&W&S32@#<Z.W-hAqUb1j@/SQ$GSJ_Z'tc<k7uIG)qus\EZ2qYBHUe[TXlB+[nTs"PJdnldohI>$@PS[N1`KkB2P5F+9LkYYh&dp!SSlhrNG8*Y@2Md"3Z3P>qui>aYc>L9WBrqH/$$NK?)*W/^H*t]W;d\_blN9sV*2Tr[pmYoYa9Onm_dKdpibEU*ENm_`oF5%&4_),2p'#ol@>.#M$j9Clo,m?@,+eo'FN3rSLd0qP0d,UFQipYHXRc(X%sAEMaFoGd:"[cDLjmQQ_4Y$@/7c(F>H@1npoAI].B$?*2&E`be`M<jr20)Q&(i^AQu=.K(r$"T`@\cd[DVfBAj!FcO%O33I",ib:($>'bT4MFA[3?I.l@an+39@R=IRq?<8D<>QecB8=:!DJ0^0CNpY--o7D)Yr;?*ZkBHYrpWnaJ8J@XA9s+u>Xu(PnrlW)eT`TGQ^k]?N>l);MZZ/ZD@42iFoYHB(/(Y`,lSPIgZWV&"PZ+`@`7NP;91JNY4IM/jcd?K5@GLs\Yen_SU[;86?")<+:8,P5?>f\$/p$?B4q194q]a(_q!H\R$/D?P`C0JG'Ip%@nFS^2gVBi:'s)X+Q/iCkT[b1=Xtg#V85WmMBKf(cVW\]<U0A?^1lYk/"e%jZ2mP\_Eb/BuYD^upqHmtfPet/k>s*-8HVL[">$2/5TH)_:N_4\.7mdTpXr`Oo+O1n>jc'jCi^.Wpj@],7MYMcP]!/=u8(T6Z8k4N>hZi6]=-">UR`0JnF')kOjK"d;G3hB5Wko9#NN9r2L4iJ\p^L2spVo;W4Y/-,33k/YjkLmW)EBq#IpCCd-\t)-LF3j_/YY?2NB!]BdYg(rYNnWI>\lN@hUk6FA0Ro([@]M`[k2(eG:_:(Q\Qlr`<H]UM`Tf!V0ej*I;pVR/sT,7eNHu>;^5V;MJW_:R!VMZ[:m(e&qTM]<8Cd!A2iXVItX%O-0-I2-^?@eKAQ9E8-f0<Z9LOa31,rYHabF^4d@SU5%FV"*M53ecm68k\o&i5&,rO9.uLLB5e"qff+i39_=E+sftm-H7#,F&BO`[Rgo$MG=@?;4/'3UqoQA93P"@=&Z%&lFbI^XsGC64L($"KS`K`8)T-bFhe!24hGWKrm#`aO3>J$d7N"*M<,Vm37Qj3)1X:=f8e/<7N`@1Hn".mf`^q*e904#gu#>GV8ER7um0Sd(hOiHC=o_f#278le<ZJ^s^3?n:?XWN2Hp\t!?F]LT%DropNIcFt@Hbar_>,_))J&l^F]>C6igc#q$Y&33f#m<[G?T(Y.#,3dm_=9a$2T^^S4$OmH04!,QR@R&^2G)=OM6=kb]=r58I<k4s62=j8KgC\m\8EX8#UE1E$\lEZrEn3#jL>f7.5lUQ>5u9jen^60pTDI/j%n+b.D<#hs"W.t%SuOWNEk]tJ>"u:X`ePL!B[Ef55)8M\rlEZ#uOJBo#$="\09M5Nl&3W]D%NW`M!)P#Jo\s%!k&VHEnu+L[8&Hc[DTtDst4HZ[W(NAf%3~>endstream
 endobj
 145 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2569
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2737
 >>
 stream
-Gb!;egMZ%@&q/A5e>&58\SRGRbJ#us@i4^VR92b\^]Fn4C.V\%2Jge_rI%GK.$=3o*[X_'?5SdbAm_Q5f/Zje'P-6"R*R$*qI)knr(2uhBXT&B=WYh*k]/TW1_F7Y63P"J9/r&h*qaPO?s)Us<Z":La[fT1+FWgZ<j_XN;G<m!"a9,,'\_!@h8l@=i]EGHKRqaaAJ<t-KTMn^\,"GZHoD>Yi`gjK\AOWZ$67BeAC@pnhm+J&nm$TIBF.c8eB]`k.gR=j]a`_^A74`3/Xo;OncL%f^.esXG$NqhB-4L&2IN[ngXaqlf[b>tcbB)K9>$G0C'#e8ZiXIK![6:&#Jpoiaa8Oi'AY8FNobqsa29.F[Y'BJ3VLqt#9MTb1jb*;Gu%4bN19UV:6PoW5Gh)MS*t%a5FR#H]5:,D6p>d!3mtoT;Y#j_=Nh-T.rk[4o>Orc(3XKHQ=JLW9q(WZe`>AC5?oQ#Q3fXN_U*;!9>=_+@,quqCPQ%(q3H+KiWg<GQ6QW/);Pb6\e3;Sp9<kcM7X7&fSslu.rlim*d1sq2A?s,/f&/a`Yf6DX4mG%:#[KO$]An?5*0[R4K_VZd='[;4tDtt<7OTVbV]Vu1)4Rn7G0)+%=i_9@XsO?lb78rcganq2jia&Tku_aYXMId<lefBE]bDEA<WEc#bK7\c!Gql&eRXd.;TT@^$NTb1b5&u-U1k]cHW?o_Zkb+(PBefGjuL[,3>3pqd&^XJICM:!Ugl.*?@NQSi#$r>,9E3Y2Vo6`G8AjU9##E?aEAjq,nHaGdqSMH="X+L0ZC0WFLsA&[m92"'ZWS!BaX9W>FLI1\e\k<=HqolqWK5R@56FMt2_31@b"9"d-FLdT'Em\<=.2<7+N@;S:m1HGnaI2T$*#ahu]1P9eH3DVEHB'aWu$H:jZ,fj]Z8g4h^9X127qO5C%AplTbKoK3e5XpMdo(j10A)*CUMPM]DV[P*]27b.?B?O]Bs`HXG9cZKK.fs6Y$MKHL-J1"JKjt'n%^YWl&c@=kq=tG6XH3hM='S:9,$N&7g8#)dV5Gd!h[O<ekF8ob)mN,[T#35n3*'2Df8SMW0mToSQo/r5B&K(:+/,"1K#=3ZWQ1DtpPj^V&<iIT]+^L<<dYjT18i8D.eTk=@+XQ7*"QU2++(6.d5,p/n[LF,h2q2T`/$oKk(MTa)q64#$@CkNF5em1Sc/r!%Q-.MV,.(:H*/eBtOeCVLlH/6tmX$_j\kro97`Dq+4IlQTitQS_es[[6l7t<^lk"#l3U3STq5ER&/eU%]q/D]YpQkDX+u3>A?=,`)YL?eRp)(Ar)k%/,\\qHVSG1M2Hoet>FaA''iGpt@%di@;g2kO7GL6>tBM-d8CT>N)7,"sKZnCNY_HH_4AS%-f;?/0$j!qj[+SE:fij@(>6>?#-r1qR*RE)[Lo=-bQg)?dr$BJ5/X%"CfjsEg08[a;Z;AX)^,Q._ESP7:*l,H;#UAlF>F`Z-u7pk*9ZK2^:">@E$9KrHaU2U@q2X'PEV:1/?#qc;JeJ?guTmGN#KPo/'Q'X@>$l#E,<YF?pmctMEq9HUS#Y%F=kP7W6L:^FoKK1/5WF/4SPd(`J([m)HccuqDlkK$3B,8aL`F3N,b'N`WSOiBDE+s/eiT?d6L*mu:I"J?@/7XqFYrS\$Ep9+*5\*5`G5>%ckp$OmE<d-&5+$NM6Tn6rPY']V_YFXQ*F:9)9<,KCd$d`O$m3b==fp]Z)XA3<[RNO?L>H-3h@8Q3P^!(YkJ_XD'o6kZGJ3KaWX9F^oiH-eN;?N)%n?I5W@805@5Ph\f<O*qc$+)Ah!;?JK#6%)4loK8+q4i0.G8)]A*]<,eJr5K52VcTMpKX(Io,>[PR7(D)oHT=0Q?B,n9^AQTC%_3oG^J#n>E@,NDW>S.A5*iW9f[h_t"9*?_T@]$X4%DpngH'U-?<j@L(fJFg,\4Ccc09YA=NTUE+W;M%=*;Hj\X!V&r;tWVQ8_Q%mI(aTOSJY4-i<cgH.cT?5$K@/"pC_oG:icZXAL;p[bjEI:8@ME"_fmn"OB2n7h$2WqDf\t!)4:G4AN\Xm+>Oo//Pj]ESO(GQ1Dk(MhU^aq7mhYV;Xndn*A$>[OX(Cj#t@tomm/FVqlfW-7I<),8F=WKF>MUrH)ot2^E3*V#WNCqD0-Ynf(Q@EZ0N2quO7.F.*T]-4ZmI2d-lRUN8?*_=Mi%3p;*b=<-Z(5`ZCOj?"CgT*YFAQQ4A/`So@<B10aE4:?;-?21i):8$I5PSHDUc(kLtm3P[3uN9Q0+MI?=FSs@LL)nF$S24!3fn8ZZT>n!k1('GSi9_A>P[c=uRqgN#I=<&A4:^U(2KT9SGTr(&qW300F5bdSCGWO,ADdE+:LGRIUUkdVW!Loqi'fq)*r$)"X_aCH[RT!qLe>rXXmemH^C(BrB<*-M>s&hApH*.qXEZW#M6>Ep!:0)Ug\p5W<7:=*9#'b/]><R\?X$EVo@Bl$>D&21l;07!B_-Dd+Jshg%U:c(I+I8)eKS64)'D^SYS0N5"auRJSp+/Q<kMmP`s5)^.Ml`Aat<cE63,;Da2a#^fQ:#jd$)Nt[u[!H!N\KE~>endstream
+Gb"/(hc&Pp&q8/6d8*uQHU2;d^[Ea.%*'+k/7e$Pk!cODU)D_Vg(##"qeO;s/2@MK/m!*)=&]bUbNeLkh4MCs'HI%Ek')sjSBg*^T.!M?o*:p0nR-eLkOZf&'+0Ci)?rA:b$klo<6IjaY=3>"U*u&;O+"l356)3D!=uq>MM^ead#!>S,0)'k)gdZB!_/\6$GBk!Rfje+e;rBn/FZ4J\7(%8!=>LI[7;DR1=(S`15sV233hZ4[>(rB:mVA?XA37<L9V8A&,f%.q:^m@';(C0Ujb:^q33k_%G7nr2:D;NCMh+<?Sd&1MeH5+O8;AZP0%Hj:_Fa:C]Ou530&>Nh2qGY%rf^*[u2CS/93oPH;#;+N+&=<I^6`I6\kGK:XQ&rdgmOG_\\S3^=D^M/k+Uo$M1GTs%Vr?nJrMQ\DodE4Z)<uHH15gGu7+A(En'AbXH#=B?MIBfXaWm[1F',LBY,S\2+e@5t)B,I2D<(-KsLpZYPJ%(^J!'IEWeOa<Sp<L,-9JVn+UWlT=gim?!oSKs5u\"XI\7FUs7HXW$+$W.tVG8=kA9?b'KR1?"3l"bE_T5G2?G3No6WEOn;QOf@FVb"C/@Y*EI]A:iD7$Iss$=MWQA1A$*C,<WX#9**OGj\Jg_h(iCLV!jL<f0YWB.Vd/<"7D7;ELT2[Nh4L6:=&BPGP'5[7YB@$N/l(m1i:oX-<:m$j0PR1)O\D-d_N@lO.n+KOU,Xq2ZX4KX[MX.LUocZ7el1,[Z;=9)?Fgi*A>?,cUW2/n1f%X0(`@7Bt#JKi+K[P(SZum;O,FW2sBEs@buo5WcSRefrT_i\WD_S<DV(]qFuMtW[`7T-G")>)q^QN"ipbJ0^+9cD;]WGBW[-[NCG2B#W54c2'f1M7+0.c$'16:.N\@GCZ&g5DH6lm[KpaekNSc@?DFQd=t`s=<3!)s7'W!?ea.C$2XQ#2.Dig;ZrSJ[ROU!Tn3Z5!HU:Yj2QVf'dQ40<Wri9(o1V&<"E&M8'V_U/ZE.7imUs"@Pu$[,<_Ts)iSsS&8Z=VB6@0R#h&9377ni35g2*+aMG7SWUcMn?HVe=e6+]-r'*fZ4U+.[MeRr.7[Utleoec3VfM7Vb7-WW\\4r*oLg6,ca@o_4I$"_;QfnXJrP`b)eiI1sLl,i$++N?,1NUbrHkj+13TO%pbm8NGU%2Nf>9jqo9eW5o0n!:F^>-K+54l<<4:@IDJnRM6>Xm%!V1ms8B^8"9ot!l9KCJ:0'A>CXNa(9=%sSVdacou8&PMh@':=!Y5ZcKC51')JY@`d>p>->>i3EgpK&JdT)MiaG4.]Y;lf$Vu-;k1_r0Irn(t[a_,8-Xu#<0cp>]fDDL`m-h+]m8$h!$+G(6-0>pCMH].]:jLj(#)1eZXPod'7q[X=GP?FDoZp`iT9mQ4MQl]04W^qkJA(ckfk&@'Z&o:,R6S>AhZlQm?")EP>Fg7tU-:VpSl09]b@SO0ZU4Q\gM-]X`ND1GIAY?=OV@1Y=p*aV4FtkeLsu4fq=]r@=:4U_oGm"NGB*0N6#S9^o^O548FVnBCs*D:d3'iUBg]VZliD6%DFW?,;3"_LOS[\V9qVc/%LWrL5W_(_Bs]Z-CM_@:o4BG)2P,6d4$kF(Dp21sgWLV3lF9i8r%i:0STWI=:__qX"-@oBZ4Q.HBg.]J!4XD/]/`Q_Uq6;>OUO3^%cYKSeE@Mg^ksXb**`f)b5@?I*@>V!el'T%0.7H848nag<,:)G#6/NM%fMP=D8B8o;*?#qu*@U5$Nk@t_1+r!nERXhKfVh6hdjB(QFW(U5]T,#S#-:jX73;X5ND^[!3O6V8!Ipb^.;Do68-R/VQGY4;;(0BVB&9Wcc0MfrJ:pl#c!*qKllJbMojnupRWMFkm7KAs08a4okM?KR'lKC0.j\4[LcU6"(p@aqTH#d_]'p5/#p0hN3]la#e@I6\uo9RgH,fhi[=F.tVdJ6fm845kRM\1_TVJ>gVh;tkF`/iN)M*Wp<@s.@%);u-j@Z'QEJmqKuBNgJE>Dp&F=Y!Lat.9TnV6eu/$MC%u_2LUj-BHnL>UZ4+rp@CsXV<Wr;i44*pZgJ^'\_7E5Cq_mifK79?-c)iI#2Qjc];"`TgGAhD4*k27qUWNj&0i[TAa]R>M.+;-CCp8BN$]@?jKP`8]#7mo89pIm"%.8DFF`YtCW*is&&Eo14P/'="G[Zi/E1,YoJ1Ekk[6ns':3M,*I?QT=KIG*gJ;(PkO[A(#j]H!n#3Vd]\WI'-nb3G`UsjVh20@;5^WC8&C!\#!qX">`!(S41.#/!mld"m/O>pe\0#/;?uBlUZdn5*2lC:j9UT'Jo*c?VP*amq6qC:B!gY/i/+EaLPq8e'<_9_XG@67[bJIMnRJPCYoqc%G:$C&dRJKGpm>Kr*e*[E[7!18.nEBjcAG&`\Q*oS<\sAeW3r\B]18big;'CHaMb;*\<S^;H)sf9j3:Tch.-pkYmfXQJ@gK*p#3(!`F\Pt?=DU2h>o\]n?Fh@C.R3=WPeDdE=?MV;B_\`[G.bmm4?Ls"h3\_P!+&[r;7&jY4mJ)Hn51GKf2Ca.^o].VVAkC)SpKb5Z>.G-<u_?G)t)F$f0+g%k<-2^RCUNsltnR`D'bIt&0lO[,'brp<%2!>a"p@tCfL'Z;`l(!_3>s&`d\n`>mY&DrLoK\0QSBU)lbJBR-JCfeJK>9:nuCnMV0_':c\Z<(HS9&['i=+#E^a+$+$^6Gd&4V`*Qg6g&G>J@,N_s=^gl>70*_f~>endstream
 endobj
 146 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2479
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2550
 >>
 stream
-Gb!#]9lK&M&A@sBbc+-;LD<6UP^5t\gI6X/gML10"aXTfg1I)j=/+a;hfhW5P+:0]=r9u<5iSUhEotWZ2_tep!<5pr1X,qQBCO^f'PIcY"].rRb\lA!D"?22!XU<@OT7_cK]A)-3@XI&Qq7q28IQdT,a9JS%[Ddf2j7\p30?KH71]]U">&Mn:SNpR17#R[b9dfKP_tk$CQT_p@PYrgLd\LY_j-V1OE3r?r>LYdODs1(lITK3)3(:RSL-bI6pP\.DC$=U\m*?)+s`;H6M>2HOs":4fUk?0Bl1Yl]!\*2fl4(dW'>^nolIdoa_HE(&mRkA!AB7K*Fh@&%#'T?L5`Q<PT^?C`nfY]#m-O1/B<!ihr9t'&O*(:Vi0fmQ*T\X1?j2r=(\FIq_cUsK\8::g-c'#M(mp5'HAb>_F=CEANZ8(@0k!SAIL5MgUdM"qR_2KD0`$0#_OfL?B_bJ`2usX*&>@gQVS8OEf8W$@4%1o#UV6T&0jq:0j)TVG.<e`Loq#<>Iu2jFl5U\9Gim;9IN!j_N1Ms<C")sR+/&C#4S`RGF;$f2.])3k2nJLRljc;d5>e`DS408jV6:2Y%p.8N\&;ZW\kKeeMS3EZY-"#gZ\tOIo]2O@W9I+ceA(0\H>_t,^*E`F8U?';#pT39&3o$i!^8-,L7CnJM7l_8,5'6@XkfCHhQ^@?[=PCn.GZ\&b&RYq1W(j7+lY>YR<Q1\1ip\kad@,@fpSa'Af8*S'7>mg+'.E?!+=r.Vb6[Lt3ChQ*0%7h<S(O_.[[cjZf/B3PnhX`kYW1#`TEk"I14EN!hK>RB:SH,oX-g4MoUBgqpM$m\)2i8nV1MZ[Ju^XO.Cbf;V4`/cg#Ke+FDRFhKCXMn[!4I*blekL5u'B5:d)aspJ;c-C%jcd,3@hb2THhF@l:Q>G>()tV0p'U:R[M+>AM4o9*h#f]36XOU>LrMu@,SidNBg=BZ>at^2kU3GsO=fJs'6LFmJpiKVA6uJ(d`i`LP<0?H#366=I%YlNMbFP=358XfA\NpWr/@0g/!BWQDj,fei'-UUkFU=r7HOo!1qDiof2$/E/B>WU:i[@?9Y"W;p1.=;fYqgaUL!fDC?ufE[Bj"ip@K,,4\Ud1Lk"oN%<dbTjAs\.-1W!V6n"ffeBCHV*Icr8.oG#.D<EPHZ)tV>k>tkj>2*8j>;n,7^>@^:;.K!/E2"OVra]%6s*36>>nR5A_q%!CW#F1^fo(qKJE+/`h+-A_PN?(;iOW:KhD^Jl$CTZbWZN%bOP3Jf8+$FYu=+r"Nd&9qP",a]@BCj/b>FmqLqeMs4T/$V-GZ]%u%Kk&9)(f/J?S1Ncas!M;h'rXKV];j<4frc&=r@,B+#";2lbmlqOF?`/.qkqIW&3%?$i4f-8f@?BCPDG!>FA??/grf`FF;lsdIo&L3GE)%2/5[eqf_p4M@"*gT#P""df";q#>IpH`0oZ;BtHM[oA&7-W1fjl[sL;j%m1_.dbh.6l(H^PFh=#fGu_gnMln[uVEfF?f6ZiFA04AWAm:PR(k(=^pf@7,-$rc:?JiP0[t,f%+Cbm,6K!L+P7@8p@hPK?3W?sj.hXg>!cNO/pVqls+6eGfO;Z"\*<-iI4.W#.,QQMG^&&B"P7`8qS`Q/Js/gXn]`K%i0YB7-2'HZ]`7T]hn`.U5n$D<j\*t,;?3<IjYD.$8:r7oR!2E7[(a<@E+/od'b22N])(+BCR>7]31p9ll\gpeBLO]?HTO+%/mJ<W%nlXg(#?\#A;IHZ6&OO\D:>!;s@_T2>J.`s11=I!kY.qm0RI>=K:-\2D6Q5RJfV<^&>.H?kc;/cEcNkt.EAI%HI7W[@1FM5,BN!`1pAWg3_LPX$lR'SSUYK;b)e+>)QfI3rL-il97RUD/-dgl^@VFMp2hWd1T9D#=a753F3P=qdr4C`ppL&"X9DH'Q@O*[r>q[pRYu2O2&=TuFdb2ZcKV_!,+#s&\*;.-D8o<b?R_;k9\k[mNG6#Tlhu5Oq5h43VlFbBL`C0-?U'II&@u>Z$d!*OSG1<UuNA\*coFAn6n8Qn8!8`4dClL?3JO,1&U1kH50@M`li`M#n]'><(M\<>V`2p_`])7'kD,?]bPNI1bYZgk&gLUaN]7k-/UlMZ6Lel4g)%Jbr1S&7JS]N!W>6FC'XK%iEVKqR@e:fD8fd!F#AMX;^dcJ6Cr@tFp*TPuGL#*<1*g-4S@IK9W.$7NWKsZ%0f#k/h6bKDgNc#4s`L\!,!C4f:@Qoe2Q^LX'*5d0dqg,X)`rs#'U_Q*fr6(/-s-`_Jdh>ZpDe1ln\ZZ"18@&bkeXf'$?$0to/o%^tfb"9NEN2(!!*o13HE!"a^M&n'cV1JHIsYo0=u4-lIbkXmiact2USk=S&#JS\9pV?rbAH3dgA0EAT@eO_mC`.Fa.Ne!+k``901naJ(/0+`$0?M3K]-9_["GK=F>He)Y%Y$.4-Vj@:#FQqfJN%A+HX\VK)\gaAC+]^AHJ'F!3)YUY5~>endstream
+Gb"/)>BAQ/'n4c<3)<h(X$qjQDgc[Ha3BWSHT+RkV(WA`8R1d$!fYb2^'>c,;MsP>),9Kn4.23^&=7H%SF8NE?mp9pO1NX_#C&%W^V6I.)9eC3"VEH#L$RFQo7R0RP_O`"KX+]fO*WZ4E*1%G&k-dCId@^`q>gl#'eFj)'GFi8d#3JU,0qVXNs4U.J.XGn6IE8RP<][OrJ:2bJPX.5LCprt,`"cNCl(^(KRdU]\']_NZ1.-cI9T)fVZHFre!PeslpG^/[NugD\o#V;4sN?arNL53.Ie5c=?l\UV6^3cg9kd7c%^)+8,_dYYJ8(-RB.bA-,EX#(3"g1gMm`P&".A1!4Ro1],3<?+ti6OR!;pS_^rk,A:MFN*qA'XigP$d0A];GkB3501qZOa8t/&_m!"iqBQos@*fU9WEM*%.(\<'eis1L!-mUN;8G3k[\6.7_jUpY+\kc![=#D[m"iFp2DOIGE.Z,);3W+1Z5pII+\osHpEBnp>A,IH=JhV]$PekCK<urTt^,PDiCU.4N0'pT^JAa"9r3QiUV#a^a\Ql"'.PhpW=#KS#9r(A(K#$d@#LH2:b;rWA]+7!KZZ7pWW`E<`>RP(6VPI6hPX]@B!+sPF6oc5qi.G8`@"V%"EMVu6$+Dnj!Jr?BOrPPSf!1i,2l1[Qm"0535o/+OZU&4_$MV:CVT>n+\mAXuh;*Rl]=Ru\I5c5JT*ub\/.Ml:)mTE3Gg%]fLqqsj_[2"&AiG8]]:7cOSk$P>fnW7iAQe3c-b(YtW\Ndp3HbRLXI[=\EP2VPEQEhmJ:&?!4lCL1GN>UVB)BmONu2.,l'.Fdi(%5@1=LcFJ6)=Z<G*.V,OAlknD5dU(<&H"W:9r:k?HI1m1NX8\.b,[:&'L,+r:XCg*_lZds5HV0a3sj2Y_JS>8HGJ)dOojQ)/b@1mi=A$heeV6Uj%h>/ZKB[rCl^?$r8d[KAX8I_!0/^TF+N23=RXWn)[sB!CfXnaLaf<>pta$QK\SQH<aMKtnjnaD0q@"!T<tLfRg@DkgjG8,+.DI,OnLI/PoF/NJRZ^.ZkLZ9aOE9]HugI)OH1+%tME_2ia[M!-h8"3f0p>imI^!Lel,K9a*b7m4mpFPjs$/)5S!'8g#9.:tjCjn1d=LWRJeE;+VS7t;fdI(#Nf2MM*.43m!G;=qXmK:]JjVpA5@POD@\/oOQ456:hEs/eC#;^.U5raXZYKOL1e+#]T/#?-;R=MP.kn"Gq-ZiY"F"b!\WZf<fjF*SO@^VFqH8i6]GL[&sce\"CUi?m>Bb^Km)>,^^iJun;1MbV\)Hn&%c"?4c-8,5!Y5a8tGXRb$_pk(aa0eX=m6]ELu:3_H&l9nT'^oZk-=fpXgfb=fqJ%u<@q=<MCf.N%Z&3l1N<<k1SSi:P:S-El[#:9Z^KmJD`N@LB+mV">$9[,UM?r`qa(5U9Z+$Gq_AsnpF@rrCc(kKOYI3#Mg#:7\f5[<s_Q^KHL/R72.l[F2P]ioI[#%8V0a#aDO62GM^(`ucK]S5$C[?OBti;U#:CQMQH<b:P,N;Weg%4FGCV&*af#129ijFtT$e`CNt%1:8m9AP<u"2?VE/<m2"Y*rOhR9!e$/1FP-/B%h[q/H#R'e%dubf6tojCs1A=fkMGMUg:QMr+1_<:f=S':`9<o[Z+;8ZR;!&HgK]n@2L\TPU#sPuX$i]&2<UNf1t#3;t#%eO16::Mg^=YEmmO*4:KVcV3`><8+/c]gnf_?a*@QA'/OCd05NT9D!X*[rhemlS;a'(a[M\CpRYb\Dqk,8mR&!diHVeMVntaRl&;X"hloB\\8((gBs^l'Y-YBa(Jq1ROQl;<E[&F=?*caBhu!9I:3T5@O6qCbW1qYiVu6(n_?O9[eAZgoXmH[i8j#0"d6;KMm;TNZ,1/Gn_qrdg\4e=nE]a3hI$;+-EUh=[$(=YbZ]:eMH%E?U"X9)N6Eh)Pb,<5!DSiEEmYN`F//"Jcp_,<C5c>:m[s='lG-M9Q.!fYH_0M=5;7NNCgYE2Jc2b*gJ2G)XB^`FF`HQW\iZs.WU76rOC-G$m-a;Cbc>".M(<St='4%be<1S=L)EEA0^Poch%VPmlHA$b-*q]g/7rB'n\e)VA?jd:rh>9=imlnfcuG"W6$28$Pr@dlaT@FNG[dms@D`)+j0s'(m*Qc$0'=Grc?T+)%"G,qZHM[Y+D]HAfW$Rqb*Mpa.>or7)kB,d!KT)*rjA`4_7t%16WIW<G?LDHp7VlZ^*'HGBM]N5eeTLDf[pk%=Y!%I`#96XN3QH^!UW1o<^8l`o7R8Y(.>;lZljO9/I::/8XrcZN]9hhZI.NK.lkWn[F0:B*`En206eqkdl;`Ho/$foE;h0@RU%Uc*;O=4SXKDB2FJZhLcD7uK=GD8P_mfU?0>,9$>\Xe4M,C=&U*a?]K1$,G"N7h2Fu<!m2P`j:&CiMjr!u&*9$9Q4!FCSaNP^@g+u+E(jAJX?\PmdA9]dYOth([ALB:YMeU$IAOgprm9I&h7o['$P-(?LWGPE6ZmlHc`^g+&U(In8s%meQ]+4gI_RF_:G'l\dF".K[IfU+1[JU~>endstream
 endobj
 147 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2379
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2465
 >>
 stream
-Gb!kthf%O5&q9R^0i*#(?HS->.8fi*9s]bNfkiWe=r_K7[*71VeZY-6]XbfVL6QMr8\@n$""A0p?oo&kc?qG*`u.b\n;mFlZiG>0LS*F%TFBuW5WRdW^OhC>m#N"f_C1Bg!JIb3is`8_Q2$dV@j5J.5pV&d=@Bs@BXn(N<mCgqE?M"^A0=DS-6.nG`(1H_Qk*^&/E2=\+i@_>&gWLS=Q2k>+rQ0r&P6HO3M`uiN(,'`\8Z3mA!53#7PLo=',&?BJAI!-834&!4-n1q,>h-'4H'S=!Z"7A=FE$SgOO),`jW><j0@I9@J-bScgaV?lPW#\E"oP\gd'jY`didu'.sJ+1>55QAq\9f]@R]/"E=M7!oqE%M%9\4Hq\NU(XnS?<ML<V9>=[*3Ep4Pquc(g@/be:2A#sa,)j$>K&^H0\;3B&N6@S6+[WKL=brQhI]n8U^XoZ';_>?W(9hJb:"!r)H`*ZMTa9W>_[MO[@!:okMj&sQ:gj8F7[u.e)Tq#^4>feD>nN$nmY9NHOUJdF=@<dfd."7IT;i)p$.]!&Q=_V%&U\`5aKni'=]H*E](u]@/IH&ED/oDsiZbR,Vbe=L/ZuKLQK24P%;"('91H_`R2BEJj9,joeOm^rhTqe$rA*mY8.cHu\<%L$GdL<JIVh^5@O1T>5fsI.35@dfKTOcc5+AA*fhXbVG;2>R],o07I#1(5$2b`<^1+lGflQ(_(O.WS@2^rK3sXAt%C?@9m'pGG",1Ks_<>M2p!JHib.u]l:[]oEWU+q..C6AplpEsqluO:G`%XULj=u+)O6KU?k_MG[kiI#(?GALhi=32V@P0:?bG?<0Wi4ZA07?IGVD@o[D-(,o[9g;P4p>/58SW6Qj9jt5>&O:!kq^]<'n5$jMb&r]I>nkg.%RkDVpM?j5n*U7,i2lmpZ2)A,@itRBS-37X/QgtGotmij2ZUdZ=[CM%D$3+ZHUH+k\mj]D>'X]O&gI(/O;U7oB8K.id!(FT"fM25)5mX_V!T:)8bcW.kkr3T-+CeC`Nrkp@8>@[V_1rp[is\<&T`#&SFT\jfQD`(u8B'aRrY)?,ReXd7'TN?S,e7I&O%[::a_H,f^$tEN>iiFM?V<n@U5DNG"jQ$F4<7B5Ujh^cM4qU94n7.Qd4aZ"aaIWsZXYp$PhVhU*$Y]0:r"qCG\3)LlMnG7/V+ei^f0)M+dpeCkV)[4#L-68"2Wi1]XP/AA6o7d@E>k!7W=j8=&jLJ!lq%[EpF6Fp<4\b=a2TKgD,<?\D9-]_u!#O`?`AFNXD(,>bOZUGR%3PK2D)2qB)0HdVF+aa%[^:nr<Fa4JK2]'57?Mo8BK:G]c$s0#@=Yon!%oh:_R!Vuijc%U]Ql^%`V2K8kcJ`TMr%T]LQq5-T.`EE?j[]NGgY84oXEaAdD!aH@FBqmQ")oRIJi4-APZDBD'<0,s\Q$RM"U]-3?bo2LNQ7^B'0*c@q3P$5?aQtQ+$ZM^iH358b@Yt8(TM:O5(InCrQh$,TWI/J6`)e;;;=f>?Dh0Sfj!\AO2LGP!KYkI4U?:gA3t[S1Yn>jLBZYSOfJ56,/AJGA.eUd(0K"]QkSQo3EBOKeRCF]_Pmd*jh@BQ.M]O7o3=m]-lP&[a-D6DFs9YoXXd[lU[n>&hs(D]NP*tQh7qHL(Z=_ebP(,4b)+T:?#tW=Viua=09NeGU/=jV&0*f\hFnYJWiq5He]<+cT,f$i9)tGi'7`NgU<W8j(:^[8E4``Pi,0s@1cI&o_K>YCPNK+4-hmmuZQ*2[rnMg>hq-K5]6'Ej5qKaR5d*uA6aoA`A2d#:j5-q(8D2fEc6@qB^eYl1846>Un%Q?EN==W53hr'8+m"j`0,S:^UsiHHna>r@7tbeMph[F*)iBEKmQGd-2Mo\gBf)b`dbhd[:,RP"mGd9Wfr+ELp`&!pSDW.-cMn=Rae-05U0NiuX[FH(fV*sQ`%CN2<\Ir%*^$=W>5jq[VZ.f$G2mhBYsYmXn%H<,hm%[75C2-:Q5mG(*""pZgK0m2!?7A*GPSK#^K$1FfZRC,2cYF'rjZ*Hj4/WY&N[%4N(Uj:D,etf(^eu\m5c'@l5]J/b#Jq0s+3sQA$?KhZP"url,GZ+I7R5gGHIF>NP#(gAW'?nA`1o=DaC!nn$2*$qEH<5l2MTmeGm5(oduY8nM,4R[]e`:#:sgPl4KL8UNL;0j7tQE8X1Obgl6lKK.g=s/MO$8:,r&O+A)@+'nC5IHq=D5bT(poBC8]6qqKa]Dk:)!T@>7sFb>?k.cJh10apRLUc4RTaKL$fMVj<Tf*9D1-[6!!?Ms*V\$h[r3`oe[RV%gd]"2`>OH<o=pSi'3@F\iCCCi"D=P%hQid`5WPJq*F3l%WN'_+OMrSLS(</;P!T4]kT+'8;?A,~>endstream
+Gb!;e9lo@)&\[L3oHdM_7`,c__2mA61U_)"4J(6-G5%.-"@<_V+JC)HC\7)E!%F'(8fhl8&j,2)]+!Ynqk;p57Z0Nf5K*Ta'u9\Mr;Do]M.!RiOou(Bmbqb4qgCpVL^;+#$3?!@"D9RW=cLVq3",;iaFP*`LbbDc!f_`\&$pROP9:8)1ke&f5o:CE<3nCg_CX#r@8+qo,Tqd&nM$9W+A:`Ga,r2Lo.1rDj?XP-$1QV%7a`D1''f0/`q"Yu,_]ZN;?U-':`+".N:;t3LG:Z];35CCB#>H35o@RT2!dCEl#"5LNai;ueTe1iB\<:AocN_`ZcroP$ucoc"[!pJEP)AdB+]91J6,5:>Kifab2^Dl07kn%$<U8PT@)Qc__@b_:@V#%VcOt.A]mR6Y6I25[4q<XYkU..IW2b:d#\qjhDgL.Jqm4gDZ&0r8Y-)SN0$.b/B5Turi@f0r)oZ&eP":T'Lq?^R%celn"%Vm.&J`so59:PmP)54Qt8])d$S;?+@\p6dF"&-T>smj!n!k'Gj9:i9c^c`>SEr"&JZQTn%s^c^hV5sQ/n)W(r<[uQV):1V60p1^]+G6XX_mm@;u'fi_o%6*4Ch\#59U0,t]j9T[m/2?j+[e'9QQ,hXpP:r5."dimBYKH.quhA-XAo)WZne]Y]_"-\^LQ-H'a:`;VBNo+WDZn>>]4OOre^S8s+bT6g20Ao[364W?;h.!`6,r/,-:8-'PW:HUW(6P>E,R)TSWcf'$-"6n4.hOG+YZ+:Rm4o6_km\1<:g.Djfrr>[(8(];'=1YBnG^#*bn:h*^eG_GN9X#Pj1:#^Z6kJ8nV)?BaDrLeIDEA`@MhJc'e)s+_lc"X??fiI?a;WnCbN?$mG4XL4oP(?F/*f'3>sI<S7^NQQK2YiV)[gF.lR1)+`mM.ac37D2""j4tFr#W-U'g@jT6p7cAe3<V`N2Morpeg;Mk@,,)t,KoYZ98)g#sG1`:MecbM%ui<cVb78%6Q6KFf#nKR[u$Jd9,r8&T*S$s>cGiFE`&,;pQL`hqWc1e+t<]Z0%/Y:tn_*1[S5G'X57VeAA``5j?[2K>TUD*XOYVo@T^;GrTOPCbWJ/h@18;@.$G9!].4e&Y&<H#k?J.H#8!HrtLj>s!@,i-^DP>a4ipl/o&"160A=("*[m#Uiu^;5\.Pcu,1]*i7M?eKAV87$gq!^L$PFIcS*Rf#p?pS34$EWP(=YJZ$!uES):JA1>/Z:1+2Vc=W_N'8CjbH=-oW%/esk1#t1,DM2gkn*8b,":b#GIk+R'>F0.2f@Lq+UIIqS@ZZAKV$]%(0<5.K_`+V'FIF\h_XG>FK!)A[6[j/_i0[b(:msQF;G4WW4(cHlm<r;`pYffmCqFQV,?#6a-LkX^iaAtS;E`#T\3+AgW.[fd8,LPc2&Nff/qjB!m87oOQ)Egp-G.\4J?L3Ai*Cbq#faDml\!)]C>8l7?8"SXfT6e[o?aNe_C#kMD4%C!E??_NUqs(Rk_&#,q9Z,S0se*#bI(7[?e&X7@/Wnn4/G&1nn<X@VZ^J?*'>OpGndE#70M3L?'O.ST02lFq`K/V9Y_d/?WNsJ4U]\?On.qB6;g<ta*)+RBgK=ZGkh3[_hX^W2\1fS8Q.B=RZ\r0YV^bor^q(5:k@pSiO5l!94.JLC`F,Y\KX!hI;iZNb4Wd93fU,]CmLMIjch8>oWn=8c=g7E8!D>JpPR?5ef@Qo/,Yntg:i9h'kU2''Imqbji6cQ1:KI4e)9<"065j*T7=GE_ThRd,('cP$7ZO5\f^`b@+FHJ<ihHVZ3FaaC(P7^J2LSh)TtVA<@TjpTAhtYX[4>Zkf^7CVe9A(s*(a[-i&I-iM5P;ch0NR<[]9Gro0&EY'6Sr=]l&4TH%-:*L59q(JX8M;ZERG`bE?"X>'cJbS;p'Y%1n8Li8ZT\TQH5CWq$)3Z=7]2E9$mH=T7i/H/X.LD<"<I!)dONkG[#<VQTlEODFUODmerIg),$^%%,.&%MiH8(LpHcKtY*Oi)8<`tb_*K&Es#!HHs?b#?ZCo(9?^,0I3Xocd!U[6@sZ@1uA!M25KLo6DjRD%Yf8YuEYg*gY%@%2QMjFi"AUf;nW6i_DC:.[aZp\T"J<WN#Z/_#e\5Bs8?^;ck6J7j_6fl^7$.h[2eETFs!oR\NIlJO/b]G";kq44tXC/e05)oZh<2O.Jt0miLus?QHl?QpR#+m57E&I&dW*MQXTW\'*@S(%2^MEfY7o_=&J&%StqpA'X&gVjIcmOSmWiUa5h4LD5Z$2u@I6`%Oah]l]$OBH=ZBK&^7feui#'Z,'J.6m``cVa:6Y[37OIF[@'S0ZnNI^sgsS=I2\Zbpu3>d)6J2Hel@Bk0V[*dTCm\rquk%d8\Q(/3'J0-4q-+oepK3j4h?:AbG9ZXW6-QD4I\M%BL)=KhAQG7])[-'b6bGD_&B$D;uZN#`;NoCn+B3OH>L\pn'=RnF;5*^1T@JrWAkq,<G~>endstream
 endobj
 148 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2231
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2115
 >>
 stream
-Gb!#]>>sQ?'RnB33,bWt:p$3?I:FG4h'pNb+ZoSL(WTC)MIU3L)k)96,M>g3#h6K2$k+qCaKfn?hfm?n5p=#cl9DU$^tT1nqMkVg0UW"X7)7jb`fnfZ&I$$"NC!r)Z:*W0E\T'5[?sH0Nft;j+pj0<#QdU%o/EFR,R'$V3"-r?,RJ]>?o\Q3$)0BlgTc,?$::_Nq0"<R,RSf2j%)_X39'n!QpaURa@=o=)Nl3Td]KntM[AK%K^J%]+]4Ipf\4]3A3F//Z$[f7#pUppm?j[p?p%uSeU&OC%Cju$XKseQO0p$G=7<eN*3X1#1Vus$*6$P3D@khfk(*#Y8XBNQ)/Z\s0u@BPh!57QJgc2l'(a4o_1r&R5,YogbN[E">,B\GB=AZ%og7?sB:/T+P;b,K6j>IS1#nEgJX]6q1B(Z;&P",*(m<_"3,TM@HNf)u]fp"mRApm%^r$(/8\7^P3Yf\o9+G%l7qgsHU2(FK-jbak'(LT/&qnB`:_)+UWBA#\b+LtA1ZYG,>hH^,6B\R+nu#d'1_leiR/(!"3mF?7^/[>@Fd?(^'Eg$@5(]o'bI#dAiq35gBl4^,YUYpG\CM'kP,m(^-qpHgklk\>`0bKZ%C#>C\kit2<r(4N[Tt6F!\$JL4"b&:I,*I)!5CFgDD;b0NW?u@$cdN8ga1$=^4fMP\+Xm(hOjX=T*,V;+s+Aurf%/tBEAI(*=);M+G-0m_jH#3\SuE<5hk5=-?Q7MW@\1Y2"r]UH)4,=/Dsi92t6(=`m:`pQ!&^1WM7hk)R;KU909pij@7Hr(D.Qq3&.?5_oma%ZQIjmHX*:2>Da@uch87Y).Kp;j/374fhBY`14TkjktE8YFHPf&K!t3G1:O9fDFWZdo@edK@(%]9V9V-*Npa9cDif;Ap@Jbo#%=ZYOnsac@3V:0RIDWb*bA-%UJ4\H?2&E$^>>qW=0P@K1thm%T9/(DhM2J=+X%6$-SB:)iR5[`'RK)<@#mUMfaU,C%LT)Sf219O?%TW-80OsfKHZ5"@G'=#+316e9AfAc)N?L03cD7-rY5Q`^t.H[Gl&l0psg,]5-,<KJfV?4N;l1_'o3,q/9HFHr*-;G2)I_2dj]Yn*9jWGf+U.Br*b,4=L\*Mo3ZSdmO8-s9^J_8R+`C%LA8]!di*,lOQ>RSY>Vl$D\ZYIb43I9VDRu*`khM&?ULKGOlNX-iTaj!8sR\0iF5Vk?#1_E._?qTXBmcd)_!t4dn]#qQf5<1[p[oS+d,VIV9`lDFV\0KF+GeL#p].BqX&NJ-rRB[Um<e#1Ze\5Ic'8$8f(V%bpm"DZ0#6H%UB8U[p*h^5j)FeG$IdXD";7MQKHhDda\[h(Hj^)pR\'N\b"]ASR%k*cs9k2k8_m1P&L]&=nM!jocHf.XA_(/l?TG5]o-Tj3W5J9U+/n*s013X.#/qQT#=1!4,h2g)muf0rQ??-5g6l;Vj7@1^/KrC^=l=FOOO=>dt&f,@R$uZ97NY@9&DWIbtF;@?He[["-VcG`^r^ee$%BU$*:+!K[0XNKfH/O^OC!!8+t@=9f2>B'dth\[P\b[P5#<&IEc2(B=D3a\o,5sh8cu_EkMk&Ke@7ei\CN6JgIV-"F*C;Aa0c^.)W`%EQKb2F`5FW@n?(;2Y6?6Eu;sGmSn_:L:C"S92T%!id'h\KYLRQa2=:jUZfM;5M%f/38cDO>YCGmYLIfkSXU7Q[)L735O9=[Q3$]5oY:NVA"T18&bqI<-*hOq;g6IZVIcU?19eG/3o9C9JZ=+Jg(2Xio%lDJM[^^8`;i#A&\^;;rk$<S[Q.Fd$uNsWlfUC<Q&gMG(MTSF5G"h8&,FP(QP/MPdH:ZoVnipq*]Ls+L5mjG/2#HLl$Rf&q<?)ag%aV&EcN"+b@/?/<=c1[*?eg%8u.0d>s%fTDcbun+0I!O/!#]DQ^b1'9H?B:(@iQ?pG76q;VaQQP&"'O7H-\g#kO\D$,'419m^5.WS/@X1UC8sRXef'o^TLXAY60@j%RT`r9>\[V.OkI[a+%_]04Q$L<gn%.obZ^C\@)uo06"3N3eip4_+D8dPK%#OT%]@q_525-3r]0R;7@$bnWro]DV/'kF24a]:8nfL@VQrhg=2AYEX3+m[\Ig6$`4Ur4)LIL$#V2RCliA)qlrDHY[U?F?FVb@D1hL1Ood251sCOp0qpgo"0]cMXqftiY=WaFoqrl@+e!F\-_/dj'61IY30^lYXAnV#o>6p*@R,t=,5T<0_uTtWj3!~>endstream
+Gb!#\hc&8h&:Vr4Z&`.nkU]s/O*dXd1,f<BG>77,mR>c#U;O6@abKBDhb&'$LF1rKJ^Rs2#"?u.I_4LHX&')kL\fp()W9EkIeuB]L+ls7AV@nt!m]r7Y;6M2Ubmog&/o-hGF7Kn_II;EO>P3[i#*nN_IHt],V7frWYoFp$.:ef1uKX81'[&I*0MF9'/lqWZ^;=sGo@--0dfO4,q6"8,YjP:]TSF'A.8%^YXW+8A;n.4L:*8mLrM.(:,A%Y)2H%`bt:1jFgG,oGY$hInmkk_PQYD/LVrMSQ/2bYCV.%F[2cCC&Il3fUAc4;I(#IePQY&"><i9>Y%%rTP_@iR!)lAa/1)MHdtkQp)$tm?KD?GW)?,L8#))lDU.q!'U\CJpf1+j\(>c*g[*:6Xrtjg9>daqLBGP*tH,pjAj4n5DJMEH;,`<4s?"4Hb97'kD$,*I%H)%R>JM7AiZ'h[PPP.;=Bc-@Gr]6[FPBU,7>Ki6]-9U9i5DTmr+Wi;$n9MZ(aq.i"N43\kgt#=.gG<83Z7r'$i=N/6"/5k1=K#J]&k;B@m<,CKd3r94\@B$OgTK/F-u!\uGiNqGQZ&QUdTX;a5aIX4=:(71Ua76nG$I_F,`m.E]D+rK-*YcSIsTiBpEU\'Gt_++L4"t&O":Imn#"T?7O"H4j?1J?"3_IV#^O,Mb:3+MrRR`fBCcdTojHJ2+njh*p_+2;Uk"`9'>XSY=>1(j)Ds30#M57OZj2Y=DpDpj,b-DseR3-L!p$g[RL8ZABO*s-X%Hh1)`tkrAAcJKLB'aC,Etrhi*YUIIHVXkZ%iOsq!RZ(`u;&O*EXaa^@G8Lnci%sk?9N3$1EkbQ%&[0j[NIfBHY1_\Q&\`:Hsh*Gmehr=`"4$&oFDq=N!5TlEX\g\$JAi]d`MojDi0L<>P1k(&?!5Le+/,bX_-r*rWd`#LrhNL$>hV5?VRFKCa%*>s^X>lF&5U)1.-?_8>Cn/6"&[._7G]605f"Ig4%jM)n3u;=En8ha>f]@I34`Kna`.Z"e*HrrbVE_/qf(gAVODrFrg69]LHC_Ir$-QV'.0E%W&S-gj9$$Z0pcJnCiQEEim(+"gc+$6p7NKW^t&_Q!M;?d[<.;Ld<KJc!0*Hu6-&pO1!2]!;EL)\$8+5]DX:[IM;A*T]4aro^#oE04sje!jYa>X=7YhR#5_=/&m@.CA$d_)Cn"@W53Z[Kk`8Bga,\MM4HCns+=q).>W&A!?=tr'"^m/J5>d0c6*N8:q3slk>BC'!]W\_gi`cM%EESX0Gt*]mK-1IF$3k1'*#\5-@dG4p]T;X&M2UV;.a>&eiBd`ZdRZp]Hb'N0\(Xgea1"_AB$6CD355d7[.Y'7<.V&e22`jV>0-59)Q9PoPk)mN/1]FfWXdC/rGT<@C1<F]tQFZ9*mWS3fB)*UJ3X4,l'pXDK%nJI)%D:j7T#mUJJK3-;Tb[T.lsVkq+M'5<`T.D_q@CCMR@M&rQVMo-uc:HP#ofQ##1al0n)mO)(;+2;'OSm@pnc(BdbHlDAiMdM/2+0.lk>O`bLm>'6^A(0Y9c!?[MQ)1Y8P8&OErk&RlE_(Y[9;*gC.i_8)\=`*[[Gs!Cg9ml>o@DhJK7c[0h5\Fc#++l%@=>HcCb)BG`Kp-T3:2s9^fRXW:Dr5J1:B42ojaA,XDZi"2h`'aP^`O?7H$$(f:fYYQX1U8,hrrU/N:`dJCA9]&@TEg:3iD-9Rn<ZfkX/IPjl^>,)QoF,[YsDQm`CU9:o?*5-KY(?M7YTfTH]afGiq,G>Fs(2o>b_C%BJd(@)[XQ)Xdibc\\S',s(m3+[IfllI(dnD%$XHbgP)Q;/`ffWM+AjjFBVMNs14ZIO`aW*:5iVEIJEi*b=8)<LrEED5XRMnsV)olrK"=@2E;!GgN7_nh+HOjZctgnXfTVl^7:KPC?fPRiu=EQX(,Uou(OFXj'5W/kuk6;rGW:]6QWZ(p/iF5t5hU&7a>Q-f`t,"A=,c$-U9mdXE[Mo*g-"6JFO0?pbQjk;`]``T!A].2T;QJ6lO^UO!hm)4O/c9hAJ(Zc?[LGTqRp2f`8C[F2$nr:B$":'D;'X$t@BkrR(Zo(U%\a!;Rnbs\(;m6P%&JdTqkVO7DCVg:Cr<L1Xq$$~>endstream
 endobj
 149 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2614
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2394
 >>
 stream
-Gb!;egN)&i&UihDoM\fD8.uC9K1hd[HR5"oAQ^P28Ymmi6Z>TA$3X`:PZIVV4Tg3;a<a87V-$@#/<YXrFJ%tbh*']Wi#f0&`_3%MA,>L;-goE-7bhJpNN_PT4Sh+u`*CRi?P;C:jC(M4+/N'TML^Ch'U"D#Es(Zj7tmhnO/$eB4Vg#Nmo/F@k(q*RjiDY6'81qgN?oh,A":_=FCW$qJM2Td,<k_:5kIQ5(:]r+nYdDe5'%oDg:b)&OE&*bl?;>&$\CoI-c:6Um`E$]91I?@I_]OANChD8=86[BHZ,^F!IJ\'f!6Y$Yu[W;pU/S%`%)l\7Y$Y1'\F$.#Vcf.E"TV.g&NJ[XVCr)\Y8NZnq];$&CG_/Hb+^C6\ie;VE!&Yo].B"WC^OXqiZC`F'VgrVX^iHrm=o=8V]f"/1t5mi@l^_`HMg`_LP&VODH!cE*1bajY4/-lZ6<B'4$^c\:4IFW')JDPmTl[83s^,7M,,&hR10NLjUP'K`;#sO1DPTPgE]cWec2.FS\op6[!3?L!:OfB9=-QEEIq\X<Np-2Og,eW.]Kdjf:s^@TAgIATW(fM9=@hW=#Cn9^bcI,h`*[nj8Zhp6m0t'!4c#BiaJ]omk^.0jm1slaVU,C9B#PmIEmj[I#lg)G#pqd)JDb"TFC+h$/%1DF8a2;e3eqmd*U)7UG]N=]uC1:H[W1G_3i^nB:'.3`m;]*""Tbf3`p,o^Qb(QQ6FEVfnX(F6dL%,UPc6?@YgI_W>uH%u:"PCI]rb@1C-)q9KlGcL3CL:NV&,F%8XXRp:tpc<MMD#&nR07mu<kopku2$>0J)f=m=Ve]-V(MT$P`.\Mjp/;Z\HHbAIe<f+%]U7Q`&iOkKO?kd(,\$LbQ'g!M?:PcY8O4^W;LqZer(tCl5l[Kk"iN5&]`X(j9:TS?XF]D>-Wk;Td!ApX0MXOV,Q171:=,BN30[n)5\<).fqEb\_'E%=(&pN'*[Njh4e3uq`U-$U@.5&!-oI2)`XA0A%AX+F.=imQIf1Ju5RC#"2kuhS`HD=\i>0eWTZs6Va&pm=(8tBeaX>0IcW*4*t5]J4`3>`9A%hl@+*COEg9^9/9s'.[KW<cC&d/@lQh+d7;Vi+MKTErUiRhlER=.+;M>)U9V8;3)1#@0I>/1YCdqp[AG^&X16Q02:I_&G;"@HZl)[\RYt?kT6`=:]rjADb52[qaU5ctaW>gX5N=5`9F^N3)jTm5SRrd2`tgT>752aqY3;6!WA1ie=r&<p+W%C`J%#>!%h"*nbW%/B7pX.";.Sr*W[$FjQ:LGl!&iS#i^Rn4Q)?L[YUt1g_%"E9@QRZF&C&03!hg$<gG4?a"4L;<_U3#6UK#inFJ=nm7:_C^AM<J-TljPPu$8BtnI<g&u_]^qJ<E1Cj_fJ?F8L/%r;,iG0>BJY?/`I-2?5_L4VfV9@b2N!I6e>WVG06i9Ci92h.4NAL7+J9A%D50rh`*_j$b4It\i8nM_hm*$efRn4E!@K'2\eT&F=^jB2kW+B0L"tHe@r.WLod`bWQ7=M:q#6]Ed+%+,t-ECB]C:-l<rU^>*ac6;.9LuI2?CGRu!%Q=@Z:A`@Xmgj+nDqE=nnNPkAP53uOjbcKMD])_0@irbc\CVl0I]g7`Kh2h\:lC#/P"NXi@HY+K1Y^jJeQ2gS;*]rM:\I,:O(47_sn%.fJR?8"FEAK4M^BpQ7^Z?r;YWNh-?M300e?C6C[]Jo;A'2j,7jEe:[s:dGRbo6jJq=CGW<?LJbA`q$U-mq+&#%V0/%563]0lLRTqf`Nqn)MEq9WK(%=A9?5]fjRa`3hos$q>0_Oq]TMg8?G^A+.kStmE<[Tfbq'U`KDi)[Y3ef18uAZrIBHLSW$HX4oq4uf)k$fg,,E[dm0up1Kp!,6B9cX7OI@X.bu(JB\]:e]:GOeE'!8";7&u*/Db\VTa#\W&7@#QK=q(K7Cj$eWI1/6.Dmr*q0J4_TiR3"'>\oj<@ILbIpY!-D41`i6PAB>.EI`2e/dh>Ki!7NYB>h#t?,h:c2jS<^M#.MKr;-9]Qg=A^T.[:e0@ZA8_l1tB_ER(o7+I1C_mZDn]!;?)+7S;f4k6[+MJ^\7dO32l=ZW,)QQ?7]dIi.lJfUJ_;\)H''.%Cr'G[[//K;]4Rd0$9V/AgIG%EA!2ChR-jX`:=g6F^#kj,f`oag<t?jTn&LYV7hDQrQQ&fpknhU8mcZl$/mB&0N-.sl]DX&Vo@L+H7(^a0OX2-RI?^du^/@("X'Ykf]*>g^IQ]@O'$Ns55QE5\6DM1O8[4:GP`-*AoHD_LOuo^6)YCM'b(@V%2^*tW!s(/(b:1d;gqX-Wi29)iJUTpI^hV4O-M(/WMErU-#Q7Xj+O:/hCj[o>=U"'8jp/@#WDENb:"-V]]$9l#4KnK4+EFfKonkKoLi\h[31T<(Z'-pjf2mu.JS"8DRpYH]"%9!^qE=IAAfD<WM%1p0YR!_SAbDK;;8FI:dbHn>idgjbmt3-Usdd%k"OIf3aG=RYCF1[K7$r\O#p]PcW_j<:#&jRio-A(Fo"06R$(rbf<!__6;)f+E[dfQuG%M#j/"D"h@Rk0d"lBg&lm6;DC/X]3>6-eA55g6-Q`8s6qb2qp-aQ%m>&h1S84"7d0T$N~>endstream
+Gb!SmgMZ%@&q/A5eC2:(Prif*2_TGTAfS^=a-2@ffF>&M5Z98&CL/hCAOh6BdnN`9*6Ddm!Ld:&`fcg>WN&/F<#*["_*;ge`Ym0bF8Gk`:>D]AP.5%ck-oFiT7!2K@P6iXVhf=OPaG=N-97@q_Il.G#,FT)>[Mb%WRS<QDN[e[AA/_%*X.R5NX-qB'@16M+8E,`9.-<AS?"pIA"I/D-i<rh*qKG?$qCB]]2DNhl,U<SS5:]A=$IHS0"=FMmQ>$o+"HPmkXOQ_Xkd)?;(hHfY5E`BETXdJF8Obu,HVF-CH'htRL[AAO8@ZoYQ#TGGk*g[-lGJd>J^CA`c25gpoZArJ1K[I/c%)@"!Pq[O?&=CdQGEq])TQ5LFISJ37H[I`Q+p;*m,aWWp!rudT-6iRfA`:hjN52b2K%L)cs2*3(tcBj0&rVJ^6Z6OR+&9E*1JYjY5;Xof915#@3MY\DH_BYWX=HSI,F"-pbUQ:LN5kd'\e"+*pTe"oKK4P.><]Pg]MLWX'2BjUA'TL<S.u$bJ:!a$M`Gij]A?786WS`H%Bb8X.XGI-]$ER`&'o'KMrCgJ:dcZ7II=?"*SKi^6nNVR.su<FN'7=H_sJdZbQUY1OjNHRATnSWC#Ek@g\`%<hPV=kdiSGCc!K"bmD)##O9%*LE-@I7GI[i=8i_`1t\@ea2`R7#tmM.?-:mo-9iG-D]S8)h)l)R1>P&'8QMAj6hh\PocOap+f!as4",+BK'nj!AOVkOZkt*!q9Ot&;PQp^r&&I6%eUYHq%1]f/InT=23PG>ncUZk'c=LGecL"5lf=nF$VAT@K:L0Y/8l2p$9ssL[:RODX:gB4;Dg+8Y`,$bT(Ps[.PWI?J)e)f/%44;)2U;I'nXoMH:m;80Hh30Fk\p^$f5DV`=1k^i62,]EP.;k03B?Mpa1/FKK&j%pB_p/\hYg\r"k2hGRD88R7QP^3\[%0+^JQ7tCgC#K"EM2Qo"3h8bR;M_7s,XA^hD[BZiN'eM`)a1S0a>\*.7PO&8dNn*6W_"(IRVLg2fQrM)'3(c910%Nm*lS@@mq(XhAi#%]SKp&Z:3pQ\c+me!BIm%ZuW@>/C<'S$R/+I@;I>DXVWhQMRi$C!1ah'5`Sg-(])?Hq!fBIHN01l*JKr[+GD3bp5?=4@6<,J[>B?dG2d6O#aUN*LFq/_?1Adgit.Da7D)oM`Bd!m$*N&Y#7GWS#R\GtljpJA5eQLoC:^pBnfJ%DIf!jI4GJ-D+qH<lcC<<-t@"c&e=iR9h;X&8drJN>C_#IuiaEmKZ1f!HmuacO(iYBQm"+FZ"\YRdeGe59g;s-uJ6!sRnsL_dRlm[0%AMr3mL.=M!ho<37W2ud\1kPBo#^L5qnD?X[33%4f?SiN9"ga>pMA8)Al'.0dKlX[-H";5F&^^r0U5R"I][\9E'.jXt8UPl(LlCpg>76nt9$%e?*D*^ubI]J'N:1]Y4-m"m\&3_6@,aZRlOF<\O<0pHg71J7=+X0bI2L<dO$$c.VQ1ir\5qjn38Hn'I;iNoP']fuo[m''k+?*n:-I:946ISZ1dH7OaN&^2]cbOs/TM!;uU=Y+,0!-tiR*KD_pJ2qT@u)9+UY4gH;K/\!m;#6:DK_6<Na8e[W8a$s)rRSol=*m@EWZ</\tOs]PfI8`"KB$GEB#3Xj(2Yk9ZKM@JJBf^d],R(Y]C>Hqu/d+^#=ba8H3O<P2^/:cE9iUS2*[f3O(>FlTESe.02D*a2UOXe,d<B-^VnS"e]#l+9o-05sPC``?GR`X&"'H:MjgB9Csci6>6C?<8UDZD1+\jEkngQ-,*.=*eLgo6+eXp/u(D6;RVde`qMoRH9\Q,e[+F#fc?[3_]dbRI5<@_9R\p-_4L=s*^O&i+3g,7X(Bjc0.O4+fsm41<>9@gjL!/=Y9;2j<>u-u]1HXnm:BR.)YGmDA>7+8\PU,QC)S85\!9=:U[@9uPs^L/%cOuH<fV[lk2ccXi[?BZJ6NNW/_[4tl\FM&YNrp:]gq2]6n`+,9$lCUT2n"U3]l&!V(j>m'<"CXrkneUh:+:4;?Q[fI2s"Z-&AnCj1(X$(Km'^!,*eFgrs)`i.L?V8a0k<D0DW;Wk.WDXh7.![Z.H8=(m/^oVD06aN8lV+j>'hY30dfk?RlA.fQk?]Ka7"]-\;>NZUf$*Wkd545'BnGi_'"S)+')^\MhEJ"n*(La`%60:X'.U`03Gg#_+-V`FJ$'+[mpBmu#@a+kigm@RGG+(VClA6ml4:/0oV6o3H-TZBqVV'CY\#;-[>=bpX%jh\E$LTO6m9s^>XJXo4gUGD]A!"EYd?^oY]`e.<0OrXFa*r%NX9"=$pr:r7HotK[Sd5*,SXZCh/lc08I<^na>;ln3DG,2?N%.LbDf-bSEPrOh\EnQ*/bCh3l!8FWH&c~>endstream
+endobj
+150 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2329
+>>
+stream
+Gb!#]969.'&\dR4oI\A.jq8fQ7rEe#PUkV8lr_P>Ee,Z163\^B"DNkif;AXI,\1+#*gG;7<MQN/KRSAWG@Lo3pkQAoM\=rW%R5Fe5UajC5iNo@q(5jtB7J,2"I,!)@1X!=a*==bbprWo(8X<_jVb:m"Z0cs`)$hDr\UZf/.U)^9+o<4(5,O+6TIeQ&>iSKO"rRcid_T+7ADDB6(12UL6<fQZ8D+u=ch&kL13'`8.pT$bj8W1/.5!:&f>O7H'"m`K@,FEV!r3Vajc9s+@ul47i<O;8>Ciu[sO:p#/"`5m;,e:XS6D@IHU:HGSRRX$pto*'OqNL+@A0OJ4(ht2@#U)dUt;2!R7@kr]C_.0[4$4@Qs&6nB3Ln/uPYsk4I_l2uKA8`A[m#E[=EN=.'!mk!.O8#:q-GJf/3c`Me_MS+1.6i[bQ0#Xbo$/4*oNY:C$[e+M%]d1;rU)UcQ*PP8gthPi'$&W>T5k8>2K`Te@NQKCcS,)5cC0o?(U4HY4Ws(IX,FBRfL*CTV"kJH^-RKPXq8T`U=?ZcI`!khj]6?369pbqMlOp,d"Xoc,Hr<5l!QFrO#i,SeTK@6f!f[RbT]PE'H;1]_fQ#;6]]YNm%Qspi:#o8!K.fk*DIrhRUY=WqhA4_kc//0CZ4Xnc%oNGb*e`e>S,GfpYh:)/1c8bH=:+BgSCAf*oQh9,iVtm&eha!JH>rV7ADm?Z%DHo`qquL<]_GVil^T8=_$Z=N+Rb%p'_,;gqcVb\jP!KX&n&6`)`XIiU@4C_=T7f@KG(tG]Pn\2:(BOppT1X$GB"&^Ej%(#I%d<bWrO`/:'`tmro:)BB`9<-N[M00Of$:C]7k(lnF`bFB,`b)ApKWQW-aq08iNW'):3,Ns4+$Pqq?^[7-#X]!S%h$(%Mi+f.f]84Md4dP@0#<!1l\S;YNHXGb+6DrH,/_)!7$'rEe?8D#t(/,@<f2p]o5[@!oNWG'(+."3j5gUrAtF_$*'2oc<``NZ9p']@-eFAKQ2\'_9g3QFA.fc'HL-5U\46S&$tgHi8B(SliSCj$2$k`O,Wr,X,BVQeFF4;_BN\;QFp3,/.jj/[1p3P6t+2^!o=U?E)aKrf)g=UX_A6e]OL7;`%PXYROsM?BdG6+F/>IY5B<`>e[t[uYO+3\`rk>gop+2+:/<9cQ7!abs%&8p25G>9#WB=un#*ZQW+.f=<3aIJ;Z`&7mtH.TP.-S"P&Ld!,<%-HjXqo?8Kk1pf7AEk4o[`6hp,NJL&TW*nR:<[\.0X^6FGHH7g*s_eY;0&130d?-4g/%d;]KNC@':tNWB)/\2p,&;S\UM@]cnYEB`/[;bsZtT65[&"@Ba[)CIrKLsm\+Lf.jn]rdf#4$Nu:#>Ma*40L5"r%<elW"s`Rr%=iH,0g_-Rs/@q>L=SX$!nMiP\o'-9UEg8b1N\,YOU?q\Y+(d?Pg]$;WsnfAG!Pp+\nfA3?_/]LZO22)C<=AEcaoeE-ZI=->Hf-jI^;nF&7*F/PiU3Yl>:ITGc$Oj#2Dm@2H_c6C41mU>?Zf_-m?DM7.IZ`EFfr,u2;?DR2/Jn-=H>q-kItDN-IlNLuC>h`*aN@bqR]T:GGcT3L!M/Wa^E[oI"o]_K2Q8<T#8rb+a0?WS@hb^+:qRG`@T`U=!$-tR=L4A+VnD<B;4)9(9k6$^L*4-m&*jQ]IQ2IfNRkN,2+m2J6)]u!-\CE]R^C+R9_cg%*UQc!'G)._('@<XZ]]rpJ.r\OEBUtaUG/&5nBmcd=P0ZDc&SDr>hWgFT<2o>R5^jRMu-b)PhP[;0qe>5!6iY3Jg#FiTBU%iLM"@BTR?k!fe?!De1r?7@Re\B/s+l0;t&rsU#+l8:'8gC>d992Lbb`lef/9rmZdklIlfeb_!Du&diFIBrRjWT=#I:JWDEdr(UEsZ3f?N9?RqY)3DpX;)(LPoY`7c3ce[uJD]_h$+`9J)Q4*c$\1lgKO(E5#GEa_HEajN+NLpYE]s,Cu3Tp85QKnTB<Ilp$25XgR0h]Ethcl:8!Bf)n_]>`!43CGuuI\GPZ:g`!%t+T-KQHN+OcA,?,RU*EFV%&.Kk%U\e,j_>4`WUjJ"Q9\VB\Xi1@UY$YkHCYTTP.fW1*_CkN\4;^Cqm\SE":.*_gYT,N.I8On`IK2Q9#45[e_gEd5(t/Er0;2PU%HD:I#%&VQl^Xj6`]V7S^L`4q\R+n!Uam;C4EdpS63KCQ5eV//KG83KX@dJ_l"V#r.(u!r#<Z"#XlD'cRp=E7fXcR$,@_CTp9At$XBO?\D?%9E&W".M5G4'q\gVOL]9PO%XWYV^S#PKE0]bdeuO+HI*^[L'`L&r)&Zp<i;h+$$^\oh>Q~>endstream
+endobj
+151 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2465
+>>
+stream
+Gb!#]>BAOW)L^5@pmsN\RrSf:i2(@Pj//Ai'<eNSV_e3:;39"h+rQ!>X+.kh+=U3Gm'%@%mE*;05[;%H3<pWk7P=Zpq`!1>]p[?aIUU/WR]hMR8'q0s0'9Ld1IdDF=PuhmQkp)$W7J9p_a5D(@2O\D,O'H(oLVlUB_B7oT1RuEDWps3]$bSD,\T"*4i\#K5R_M_bSLb!1?:fl0:foA6&6<6n\]m<>='_,KV2j6Zn^HX,9b<:6X/b.c?pOBB9<i1OefgJ^*OZMg:(WLkrF4.A2(A^k-uK,]j^V394n@hg9pU^B&g>FULElQlS%:`b\h&!V1VgeQEWW1G3"2D^lp)M8/^a!(jM&WEaa\mNp?l]br<_ApEL`jNjLgcRO4r9hSs]NW7'a%e(\uHFT"AI5LKB6PANh$/FnpCkt-HFUbirR=A4C!'6/\9Ikcu&_JUsWna'F$P.FboMEKM^a3-m,11B?F(j]G-\pcSjOUj_//nRE14-E7p#;HjO-V$lKh2Ju:#gnq*\Eg<>F<.or)rp`hj@,"lm_\jqVDtJ_[7ZW>c=dp+Z<:^P'%^i[4*5cD46^@`M5sTiF<>^3AB"C&Q'Kc9F"P4k9Z:14?IVS/UVQ5a(cpF[-<PL-Y8%59=oMo6gJ&@RJJ?<7%2Y0:5Qsg^Y<ZcjAlg/YQIdpb,/[D:]e9s['()SNg;(t*AB#TA3!7t*b8ko?(n/ZR$?hL-00Vl%Gda*b1^1cq1X:O,TT+ZdE9N8en0oW%It0a7l4<ZM\laVD(@OHbpYu&Jg&(@KqMoGGc9GY82ZJtsU;)CG-9tm>M+@X6bjdqNr%K6S*aA(#@f(FeW_56gN#CXq([c<g-&'`FG\<=$@IIG-XXgJqjNLg*-m:<5*"3uPio%]^#pe:.a)Mogq1B((<!V7t..3=SFhj6mS87f.J\'4.W$kCRKDdX)O*OoIkoAIY-baJa+7c[>POO/',=u?^\"g?3IFP:FP^q.]B4"f<pM$MUL:%9[;6fnlP$6>7.Q1]&p>K%\LP$NjEZ7?s<Lhj,Y2d)J?M8i]lK>_QX3?Gn<R(`.rU;Nm$&^*IZ1M]Tp1Rn3^A?l595.+i\?=fgcX-hk58[0TFf"(lQKF"N>1IbaYPXR8"g*]0<TRse96f4UgTnXoXI(r.bYhH1<,9Qc+*9Xl&D/:a5THmm^5Ph1MQu]dUbJ`\i'%c=s)VI0@;.HhmW]!)9d)X.ao]b'DP0(!P;pk^2])'a0qM*L]T9)S[#Aq6o.I2r6bF_9<(c8@IQtRK8r=%Qb;*qri)?.X$UEuP:GC7?*WEM_5kJY0PCPePN>1Hm6YGh\[4RhiPLTo(gF":XTr^P)UCmdfL1+b`!cNpaN?<oe$_E:?<u!1t,BtUcEdT^t:q_o]Vh:HU<DQe#V(8%H%2'Li^;$P#[(`AZ'3E?aZ,4DabYj6!6sqC#bHu!d2C2,HIk4>>4Zk&%e&>^e6'"P&'h3FiQKb+[q4m8)I@e+RE'at$Y`$?f%fF]s4a-pY]m,\[8T0[Q-]k)R<W1ET];H#.?DSN!@F/fkqVeNlhk\XW!1b_CG,#@8(8mW.q%.!,%@ZoW<H<Q<OI\9]'ZJ6A8;,e7%c+%>11a+MUa<J$esEtX1MVghXfKHW>B)7(H+Z_4*Vo,%p!@aQm*43DQ%`YQRNblY&/2#;cRRMBW_M<HNl8oD-rYb78\nU5"mD/-P?U.I"q!ejD5k6LBgp!.DX3W<@?BFr%0(!L,"2(1&-s>k=<ZVOKKse=M1smI07YPX,#l:b2(WLhC.g,jmaJZrqQDPik&be>gB80qq$j6bVeVAJ9^Jb9R_!tuBam"$2n`3/C@9:?:([s])$\[$<RImd%BL*<RK.1G4aN3<?A>Mupn.gq%O[;q,"C5pTpAF+hTLH/'04;>nQ^hYm`VL=)dJ7:He:Ss-BXbgnAL*AGCAoFG\mfX11&_)\8Slfi;8CQZ6Mibf:L0*K2!CVR\RjQ(<5)0_JmE\hFgfsp\)(mZe;6\FLSZf3J=.eT)r^cG]C@g^Qg:VWG](<=5DE+Fg8PQ8;b'_bWu><FK0,@6PSk[@UXm[i@?g$D6G02KYWMuF7%I`kWQUXHNAJu47u!>HW$HHA-_gJ/iW%@bmEpsd)[7hD)#+'/P%cZC+;T:ZTi?On[rP8ABHpTo>GA/p7!_;lH*Ac65'S&KF/EP>n2UPDX[qA^>ZG4OulmbRbbXCgrH@!\_`,&1<o:]i\C];DY-7A^bWL(@e3X>>e?G>`?[6@og;U4]r'H;c.L708*uc]8@ti&<'A'?(@gR^4q#?Ye7Sf3WRRR8[XcKX`6<_#lD3NlH(/BRKI-?71iKSR<_.kVFOh@@R:)Y+:L'R]lml*eqZ`an^rdrTbV?`C&$H>]_!kgkoput8<97\(5:s>%]f(!a2L#MH'Kga5`Du'8WiX_;\_:Y/-tYM)=0\p_gVIVFkGbo1'=IW_rukt"<1l&!*>Rcpq`c&p$hj~>endstream
+endobj
+152 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2457
+>>
+stream
+Gb!;e9lo&Y'#!m<oI81"74\Xq_8kDGKm("-Q5,gj>]L^56P:ns"TYB4J,R(c8H=uH'<YdgVc4soK>C7URsqQQ5s[F.7.WW8M;HJ??Z-)SLLpo,Y3"*uR\mF=mit,a,D>M7Z@in&Qr,J+)'00]DZrEDO:%97prXhJ8jeN/7bL>CQ>[#"7tIcn>D=c,,L<W25OdKH//``9-%lV92s)R4pS8m=`3[+lQi3&^nf?>YB[i"Jca#o>nQOaN?jS8El;e^pjnkaGcA(.Ge?a9VQAh&<H+m+(2l;7>4482]eU&NF)mE@)[^.jUO)7&F<o83$-!nu42$0!X7Y*."K)jpk"!N(_nJU9+`:amna)V7Go&HETgO;]"'^+`Y'/sc$2.qe0q+NGjf!W4Fj6322TAucIl@71I^GPhE:YSdU#X+]fEg2L,Pi<@+Z'cR+<[\!jrale4"l$_,bA$\H(tJGq.ESh8YJ3fAh'Uc8'a0OrP4%1d@,quqX2W9n4\JA#p]3jejf%$46D+*QAI*CCh4NC2n^O-<m5'c8Kha&WE>NN`RWM$p@M),8:8eD)Z+a#n8CqjQ=`f)jJZ<j]l7t74VY;Ip-i*=rMUGH=es_4;M:%T^/?_cZomk^OdC26"la2ATH>+ekXn#-&g?gZp%S5\a!HTDVEP&]B:!MBYn7%c:5XUc]*-N<EHr:6#D);F@cHXjsaj&)NcSnqS&(@"NZhr/6_8G]!LT,RY`J5W?bap&7?#f8'/&N2*0,_3a'k.QFC,nRK?K/o_,d*d(.BZ`o2gtH"dqj?^SD!(pp?Uf5I5Sf4YbPhW6Qpu]KTs&5<k8ag0<GpO2@4^\`Z$.@bgTWfU:SiW[/f#>_3)\6=:q9+,PW\;)58B6=l$TRYA9$di]5;M<3ONkR>Z2G2eCDGcgdfRg.O)@O+ikRKU$AjlDXI3o*?:2S%0?MY+@)F@<,YCZMO=;d#p&RV`Q\A8#C>kaeOW2S2HZ[V?TjdV\Q'(UY,WI[@kaq`J2guJ:Ja6&3-%/^P$/cLq_DX@p$buUcFV%Dmh5&D!c?gG'JTGL6188,rc!+>rE_$_aJMTZi8eA4Br]?\F-oQRCRcHk#F8sfeUh]:#8RH84O7BF-L<[R3r_$nrh3=#eg^n^R7'3miM0_/)R6X9L(^Q80&VecWHsFp:*9SL[rHg,"F1/)dQ@05LCZMQqn/!U-)SV=\JWk=3+8dKB!OZ\ppU"P`JXm%4l4uY0?qnW:4JXGr71`B"fq7oJ2&34%+&+8HMSQiY6$J:,ujhg`_*V!V&eon6'0_>ni8h%`'Ep?V;E(0>=S!V^K!SSU`2c6/1(WC6mJY!@&+eU9s)u`)EVBaPD6Tge(-:(QAQX=:/$*ph"_+fu%K6PMb6R?$LVB_nC4F*qHqTr#F>.K/eT[]hT!QD<V`kY[1-)1OV(T1o2:U6#St"Oo2(3<Ij\$P`,Xc@U,Z8`ttm:%g+;BB$8fWA&fN8a@ZSJ(?B90@.(QF?8>T_9Gc6Z.Cu3@3dOmE<(/=5oRrG!YhG">Pd>+ECZE!8%:pj2TH=d,\2K\<`)R8375MpTABX-anY$af%Wt))0s9Qd[(\h6GYVi.jgra2DJ%a_n\3=#7ZXflr#Qt>XpU3nR.+HUK;[BL1DOK8/2^V,3f\ARb;ej@<18X)qRK28/af^iHiZ4,Fhsn8U7oO7/#21c7Z7iY-+q?o+W8IGj_Lj%gQR6,'--h]C5!MWW4B?dB!&R!S,1q,;Kid>$p?Z>?*KhW9`!V<U^sO6gAn?(6_pKt\4+fL6sQGu=i0q:0j<pM*$CbeLe,\B(9M\e`3cBal1rlucuqMg&DY\Ihd&6#AI;?S6O0&$bPVD&jGOeKQKSbZ&&o<QH.uN4HEM"H1.JdtU*25_MO;/Gj&121kI>W`pW@K*(rbV9>E1L9r77*H>ZK_%=?gM-h0Y8B.>htpK=gkiV3AkX?]6uoF!b2SAc0;t<i6CNp=f3r83g\>Xt\4"h;g4cQ`>:ehLf0#YalnacF74m`Q>,6Qs-\8h;%r@=gI^mbCh.eQ;p'9"9?-U3.Kq"B$]E:6u]f6$0?<a1X4!X]2(1C>4%u5T,X?Y_kcAF452\q<6!GjCF#5Tj._JSj2>mm]]n[9T]5gO,nH"E^+Kqo-]%3XL]pB.h\7UXYhKYg`@ciDmVU\Fojmdij4ssIBicB@gjYhh^V*R0$CHO"4#P&BRQOq]R@So4c:">N/BsCQFLTPa.NO*L@A7tTT95!IV+)2P!dp![DlT.!ZNo.IKpMXK-$FKU*g5O6c:e/q`iuSPMO1@uKEO&oC:"5$D.g!<=as"_eHl$"A>[jJnkAmW`sF[]"2mVV\*)Ih,e9C'i8m"0'Tebu"4'iE!kG5AHq89@mp:l!7R(e`2D4mkfOU%_R:lH(_@SDoAuEI)Uqjn@G+U8)EOiju%S[SsicnBQ*8L;\3dX*QSQtB^Zg5T6Nrr.tkud`(LdqCLb!s*r~>endstream
+endobj
+153 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1407
+>>
+stream
+Gb!#ZgQ(#H&:N/3bi:Sj=HVT;I;1CH5lo"tG23o;qEiB4c)`OX6tN]Shk;T*ZEoQs+@(ef]^U/*1ZuuM+XtA)8%[*K!-gMV?Z%8g#.#UP:,pHEE'9+C72-$&<(R+DZBV+S]o#EEV@uD*:,Ri,&>k*`%^h#PZ`&fc-S!\FJrU"kPE\EH8Od0c'd%7;,WVPtk[^nh6'P'-7Z/NiX(6%o6nut1MZt,c,YklUYm-[E1nbP:kVOSXV#lAiG*ZrDlctedJe=u\:kMJ='!k!3+o9:.f7:."[U$$2f[_8cU@1p.buY[_,G^Kq'tFKAT[Ac_TS[,%oDi)bq^s?fQqhlcSru'6.Ei.c-i4d2N/?bEME+%"Y?i/dk-`D#)gLaN[dcSulm'`GKl.P9do9es"VVl>#n]4IP`0BHdKD!Z9U9'Ah<0Y%lZ0\^Ho8AjYaEOPR^>kcHVdnP6mQaK-GgrK:gJFn<%<_q"R64Pie3/N.>PO?CQ]mR+s+Aa9u1rT@=O#'P-U<!V]e_a&#P"p\TF5q3K31V[.E'a`k/5r0U]S-VC`-R456G*fQ!KaX66^dD:;mo"\qX,9k0lu]PY`GR"H"dG!TJ3iHqo:OH-&_kbbd!UNT$48T^>RXMCGuM.5[X;]:7]$OR>C-A1Z:l9_CF!54hCQaq1NH81u)qd]KfqX*rten%(F*^%Z-%RYI"kTAo:ME*rm1_q-nYZs(1#W(tY*t-f/.(1,Hm^)F!VUdt2of]t(0+[1W4131)L(,_.q1p'HHJ*>DWEe\W$VJAU)3l*GTu_/($^DsO$1IXQ/sVH/MT5TercY+d:g9^a8dgX'>$T!K<L,NNl3(Gt%GT;m[$TO2c[0W6>]%kGG%59G[KC[F'jPc#YLN3/bc'fKQ?5/L8OVI.Zif.[?N%9\"R!$\mh+Q_B=4$FSVK:.CiZunK@t=pEr[Q1G!h\*55ad%%G9dJW]^ts+<u%1&'h?\7qT.VX64*@eUQQaDlSA`-h#XhiqQO_r!:l5_lBaQM5_'65B32uOF"8;Sp'&OJ%m>KAQqL,oK-uJl1Kthlan%Ir#7h/Z_>K7Ngfg';c_GI*E-Td5l5DVP?-?--&PZOhsE,/FS[2s//BXQ(tF*0@C!!W<=X*1Z028qc_53-d,2#WO3?S?etpX#6Xn3Oid_""#-ffI(Yh#)EM$FDJ6.$Ni/H[:?l?MgA/GmV.DbNr[4`jB=+RiXBV97dSta4>0#u`&5OLSG^hoP9r%YQ@E4U$.S%J5HfM_[H*?^%7p's?*c8^dNht(cs(aM;e3*m"%+0##]4N<tQ92E9!W7]BAmG9tg]"*/3Z):sAi0s0/3r,qZX$rM'^k"Iiin^9DQ>9E2[_TM^#nBUD(NYf!D2QrI2oAt5$M#FUXil!ZkJ&VBi<`g@gHB^2'8ZVkH9P(<~>endstream
 endobj
 xref
-0 150
+0 154
 0000000000 65535 f 
 0000000061 00000 n 
 0000000134 00000 n 
@@ -1225,141 +1256,145 @@ xref
 0000005364 00000 n 
 0000005649 00000 n 
 0000005942 00000 n 
-0000006226 00000 n 
-0000006510 00000 n 
-0000006730 00000 n 
-0000006950 00000 n 
-0000007207 00000 n 
-0000007448 00000 n 
-0000007650 00000 n 
-0000007852 00000 n 
-0000008208 00000 n 
-0000008489 00000 n 
-0000008770 00000 n 
-0000009063 00000 n 
-0000009356 00000 n 
-0000009642 00000 n 
-0000009889 00000 n 
-0000010136 00000 n 
-0000010382 00000 n 
-0000010628 00000 n 
-0000010892 00000 n 
-0000011156 00000 n 
-0000011401 00000 n 
-0000011646 00000 n 
-0000011900 00000 n 
-0000012154 00000 n 
-0000012482 00000 n 
-0000012767 00000 n 
-0000013052 00000 n 
-0000013330 00000 n 
-0000013578 00000 n 
-0000013826 00000 n 
-0000014067 00000 n 
-0000014308 00000 n 
-0000014578 00000 n 
-0000014848 00000 n 
-0000015074 00000 n 
-0000015300 00000 n 
-0000015591 00000 n 
-0000015882 00000 n 
-0000016162 00000 n 
-0000016442 00000 n 
-0000016770 00000 n 
-0000017023 00000 n 
-0000017276 00000 n 
-0000017569 00000 n 
-0000017847 00000 n 
-0000018125 00000 n 
-0000018415 00000 n 
-0000018705 00000 n 
-0000018969 00000 n 
-0000019233 00000 n 
-0000019470 00000 n 
-0000019707 00000 n 
-0000019981 00000 n 
-0000020255 00000 n 
-0000020506 00000 n 
-0000020757 00000 n 
-0000021085 00000 n 
-0000021366 00000 n 
-0000021647 00000 n 
-0000021916 00000 n 
-0000022185 00000 n 
-0000022485 00000 n 
-0000022785 00000 n 
-0000023036 00000 n 
-0000023287 00000 n 
-0000023561 00000 n 
-0000023829 00000 n 
-0000024097 00000 n 
-0000024373 00000 n 
-0000024649 00000 n 
-0000024918 00000 n 
-0000025239 00000 n 
-0000025520 00000 n 
-0000025801 00000 n 
-0000026098 00000 n 
-0000026395 00000 n 
-0000026654 00000 n 
-0000026913 00000 n 
-0000027233 00000 n 
-0000027553 00000 n 
-0000027817 00000 n 
-0000028081 00000 n 
-0000028346 00000 n 
-0000028611 00000 n 
-0000028911 00000 n 
-0000029211 00000 n 
-0000029543 00000 n 
-0000029822 00000 n 
-0000030101 00000 n 
-0000030384 00000 n 
-0000030667 00000 n 
-0000030927 00000 n 
-0000031187 00000 n 
-0000031403 00000 n 
-0000031619 00000 n 
-0000031939 00000 n 
-0000032176 00000 n 
-0000032397 00000 n 
-0000032618 00000 n 
-0000032857 00000 n 
-0000033096 00000 n 
-0000033285 00000 n 
-0000033629 00000 n 
-0000034378 00000 n 
-0000040686 00000 n 
-0000040914 00000 n 
-0000041645 00000 n 
-0000042406 00000 n 
-0000048732 00000 n 
-0000048957 00000 n 
-0000049690 00000 n 
-0000050455 00000 n 
-0000056878 00000 n 
-0000057103 00000 n 
-0000057835 00000 n 
-0000057907 00000 n 
-0000058211 00000 n 
-0000058324 00000 n 
-0000061114 00000 n 
-0000063746 00000 n 
-0000066285 00000 n 
-0000068947 00000 n 
-0000071519 00000 n 
-0000073991 00000 n 
-0000076315 00000 n 
+0000006179 00000 n 
+0000006416 00000 n 
+0000006700 00000 n 
+0000006984 00000 n 
+0000007204 00000 n 
+0000007424 00000 n 
+0000007681 00000 n 
+0000007922 00000 n 
+0000008278 00000 n 
+0000008480 00000 n 
+0000008682 00000 n 
+0000008963 00000 n 
+0000009244 00000 n 
+0000009537 00000 n 
+0000009830 00000 n 
+0000010116 00000 n 
+0000010363 00000 n 
+0000010610 00000 n 
+0000010856 00000 n 
+0000011102 00000 n 
+0000011366 00000 n 
+0000011630 00000 n 
+0000011875 00000 n 
+0000012120 00000 n 
+0000012448 00000 n 
+0000012702 00000 n 
+0000012956 00000 n 
+0000013241 00000 n 
+0000013526 00000 n 
+0000013804 00000 n 
+0000014052 00000 n 
+0000014300 00000 n 
+0000014541 00000 n 
+0000014782 00000 n 
+0000015052 00000 n 
+0000015322 00000 n 
+0000015548 00000 n 
+0000015774 00000 n 
+0000016088 00000 n 
+0000016379 00000 n 
+0000016670 00000 n 
+0000016950 00000 n 
+0000017230 00000 n 
+0000017483 00000 n 
+0000017736 00000 n 
+0000018029 00000 n 
+0000018307 00000 n 
+0000018585 00000 n 
+0000018875 00000 n 
+0000019165 00000 n 
+0000019429 00000 n 
+0000019693 00000 n 
+0000020007 00000 n 
+0000020244 00000 n 
+0000020481 00000 n 
+0000020755 00000 n 
+0000021029 00000 n 
+0000021280 00000 n 
+0000021531 00000 n 
+0000021812 00000 n 
+0000022093 00000 n 
+0000022362 00000 n 
+0000022631 00000 n 
+0000022931 00000 n 
+0000023231 00000 n 
+0000023482 00000 n 
+0000023733 00000 n 
+0000024007 00000 n 
+0000024335 00000 n 
+0000024603 00000 n 
+0000024871 00000 n 
+0000025147 00000 n 
+0000025423 00000 n 
+0000025692 00000 n 
+0000025973 00000 n 
+0000026254 00000 n 
+0000026552 00000 n 
+0000026850 00000 n 
+0000027109 00000 n 
+0000027368 00000 n 
+0000027688 00000 n 
+0000028008 00000 n 
+0000028272 00000 n 
+0000028536 00000 n 
+0000028873 00000 n 
+0000029138 00000 n 
+0000029403 00000 n 
+0000029703 00000 n 
+0000030003 00000 n 
+0000030282 00000 n 
+0000030561 00000 n 
+0000030844 00000 n 
+0000031127 00000 n 
+0000031387 00000 n 
+0000031647 00000 n 
+0000031863 00000 n 
+0000032079 00000 n 
+0000032399 00000 n 
+0000032636 00000 n 
+0000032972 00000 n 
+0000033193 00000 n 
+0000033414 00000 n 
+0000033653 00000 n 
+0000033892 00000 n 
+0000034081 00000 n 
+0000034342 00000 n 
+0000035091 00000 n 
+0000041399 00000 n 
+0000041627 00000 n 
+0000042358 00000 n 
+0000043119 00000 n 
+0000049445 00000 n 
+0000049670 00000 n 
+0000050403 00000 n 
+0000051168 00000 n 
+0000057591 00000 n 
+0000057816 00000 n 
+0000058548 00000 n 
+0000058620 00000 n 
+0000058924 00000 n 
+0000059045 00000 n 
+0000061875 00000 n 
+0000064518 00000 n 
+0000067076 00000 n 
+0000069284 00000 n 
+0000071771 00000 n 
+0000074193 00000 n 
+0000076751 00000 n 
+0000079301 00000 n 
 trailer
 <<
 /ID 
-[<81e47164355c92880ad590af94a490e9><81e47164355c92880ad590af94a490e9>]
+[<4ab54e1ba5fdd3d8c799342732b35e48><4ab54e1ba5fdd3d8c799342732b35e48>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 140 0 R
-/Root 139 0 R
-/Size 150
+/Info 143 0 R
+/Root 142 0 R
+/Size 154
 >>
 startxref
-79022
+80801
 %%EOF
